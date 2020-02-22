@@ -27,6 +27,8 @@ The list is given the id `shopping` so we can select it by id.
 </html>
 ```
 
+[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
+
 -----
 
 ## Adding items
@@ -439,8 +441,6 @@ Try refactoring the code to allow the user to create and manage multiple named l
 [onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
 
 [DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
-
-[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
 [li]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li "The list item element - MDN"
 
