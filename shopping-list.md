@@ -53,11 +53,13 @@ It places text in the element using [`node.textContent`][textContent] and finall
 
 -----
 
+## Testing the `addItem` function
+
 We can now add items by calling our function. Try this in the console.
 
 ```Javascript
-addItem('rice');
-addItem('pasta');
+    addItem('rice');
+    addItem('pasta');
 ```
 
 We can also add multiple items from an array using [`Array.prototype.forEach`][forEach].
@@ -66,16 +68,18 @@ Each item of the array is passed in turn as an argument into the callback functi
 
 
 ```Javascript
-const list = ['rice', 'pasta', 'tea', 'coffee'];
-list.forEach(item => {
-  addItem(item);
-});
+    const list = ['rice', 'pasta', 'tea', 'coffee'];
+    list.forEach(item => {
+      addItem(item);
+    });
 ```
 
 [`Array.prototype.forEach`][forEach] is useful for conducting arbitrary operations.
 The argument (`item` in this case, but any name is allowed) is set to the value of each element in turn.
 In this case, we simply call the `addItem` method with each item in the list.
 So `addItem` is called four times, once for each value.
+
+[forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
 
 -----
 
@@ -117,6 +121,13 @@ function renderList(list) {
 We will use this later to load data from local storage.
 
 In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `renderList()`).
+
+[while]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while "while - MDN"
+[firstChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/firstChild "Node.firstChild - MDN"
+[removeChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild "Node.removeChild - MDN"
+
+-----
+
 
 ## Add some interaction
 
@@ -444,14 +455,6 @@ Try refactoring the code to allow the user to create and manage multiple named l
 
 [DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
 
-
-[forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
-
-[while]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while "while - MDN"
-
-[firstChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/firstChild "Node.firstChild - MDN"
-
-[removeChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild "Node.removeChild - MDN"
 
 [spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
 
