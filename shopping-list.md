@@ -33,16 +33,15 @@ The list is given the id `shopping` so we can select it by id.
 
 Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add items to the list.
 
-```Javascript
-const listElement = document.getElementById('shopping');
 
-function addItem(item) {
-  const itemElement = document.createElement('li');
-  itemElement.textContent = item;
-  listElement.appendChild(itemElement);
-};
+    const listElement = document.getElementById('shopping');
 
-```
+    function addItem(item) {
+      const itemElement = document.createElement('li');
+      itemElement.textContent = item;
+      listElement.appendChild(itemElement);
+    };
+
 
 The function uses [`document.createElement`][createElement] to create an [`li`][li] element.
 It places text in the element using [`node.textContent`][textContent] and finally inserts our new element into the DOM using [`node.appendChild`][appendChild].
