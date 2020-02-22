@@ -8,7 +8,7 @@ We start with a blank template and add a simple header and a single [unordered l
 This list element will become our shopping list.
 The list is given the id `shopping` so we can select it by id.
 
-```html
+```
 <!doctype html>
 <html lang="en">
 <head>
