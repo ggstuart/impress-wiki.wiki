@@ -8,6 +8,7 @@ We start with a blank template and add a simple header and a single [unordered l
 This list element will become our shopping list.
 The list is given the id `shopping` so we can select it by id.
 
+<pre><code class="html">
     <!doctype html>
     <html lang="en">
     <head>
@@ -24,6 +25,7 @@ The list is given the id `shopping` so we can select it by id.
       <script src="js/shopping.js"></script>
     </body>
     </html>
+</code></pre>
 
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
