@@ -46,6 +46,11 @@ Now in the linked file `js/shopping.js` we can get a handle to the list and writ
 The function uses [`document.createElement`][createElement] to create an [`li`][li] element.
 It places text in the element using [`node.textContent`][textContent] and finally inserts our new element into the DOM using [`node.appendChild`][appendChild].
 
+[li]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li "The list item element - MDN"
+[createElement]: https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement "document.CreateElement - MDN"
+[textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "node.textContent - MDN"
+[appendChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild "node.appendChild - MDN"
+
 -----
 
 We can now add items by calling our function. Try this in the console.
@@ -439,13 +444,6 @@ Try refactoring the code to allow the user to create and manage multiple named l
 
 [DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
 
-[li]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li "The list item element - MDN"
-
-[createElement]: https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement "document.CreateElement - MDN"
-
-[textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "node.textContent - MDN"
-
-[appendChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild "node.appendChild - MDN"
 
 [forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
 
