@@ -57,22 +57,19 @@ It places text in the element using [`node.textContent`][textContent] and finall
 
 We can now add items by calling our function. Try this in the console.
 
-```Javascript
+
     addItem('rice');
     addItem('pasta');
-```
 
 We can also add multiple items from an array using [`Array.prototype.forEach`][forEach].
 This is a method available on all arrays, it takes a callback function as an argument.
 Each item of the array is passed in turn as an argument into the callback function.
 
 
-```Javascript
     const list = ['rice', 'pasta', 'tea', 'coffee'];
     list.forEach(item => {
       addItem(item);
     });
-```
 
 [`Array.prototype.forEach`][forEach] is useful for conducting arbitrary operations.
 The argument (`item` in this case, but any name is allowed) is set to the value of each element in turn.
@@ -88,21 +85,17 @@ So `addItem` is called four times, once for each value.
 We need a function to clear the entire list.
 We could do this by replacing the content of the list element with an empty string.
 
-```Javascript
-function clearList() {
-  listElement.innerHTML = "";
-}
-```
+    function clearList() {
+      listElement.innerHTML = "";
+    }
 
 However, its more efficient to loop over the DOM and remove each element in turn.
 
-```Javascript
-function clearList() {
-  while(listElement.firstChild) {
-    listElement.removeChild(listElement.firstChild);
-  }
-}
-```
+    function clearList() {
+      while(listElement.firstChild) {
+        listElement.removeChild(listElement.firstChild);
+      }
+    }
 
 Using a [`while` loop][while] we call [`Node.firstChild`][firstChild] to identify the next element and [`Node.removeChild`][removeChild] to remove each element in turn.
 
@@ -110,13 +103,11 @@ Calling this function in the console now clears the list as expected.
 
 Finally, tidy up the whole lot by wrapping the list generation code in a reusable function.
 
-```Javascript
-function renderList(list) {
-  list.forEach(item => {
-    addItem(item);
-  });
-}
-```
+    function renderList(list) {
+      list.forEach(item => {
+        addItem(item);
+      });
+    }
 
 We will use this later to load data from local storage.
 
@@ -135,62 +126,62 @@ Now we have the tools to add items and clear the list, we need to build a simple
 
 Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
 
-```html
-<input placeholder="new item" id="newItem">
-<button id="addBtn">add</button>
-```
+
+    <input placeholder="new item" id="newItem">
+    <button id="addBtn">add</button>
 
 Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 
-```html
-<button id="clearBtn">clear</button>
-```
+    <button id="clearBtn">clear</button>
 
 Wrap the list and these new elements in a `main` element.
+
+-----
+
 Your `index.html` file should now look like this.
 
-```html
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shopping list</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <header>
-    <h1>Shopping list</h1>
-  </header>
-  <main>
-    <input placeholder="new item" id="newItem">
-    <button id="addBtn">add</button>
-    <ul id="shopping"></ul>
-    <button id="clearBtn">clear</button>
-  </main>
-  <script src="js/shopping.js"></script>
-</body>
-</html>
-```
+
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Shopping list</title>
+      <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+      <header>
+        <h1>Shopping list</h1>
+      </header>
+      <main>
+        <input placeholder="new item" id="newItem">
+        <button id="addBtn">add</button>
+        <ul id="shopping"></ul>
+        <button id="clearBtn">clear</button>
+      </main>
+      <script src="js/shopping.js"></script>
+    </body>
+    </html>
+
+
+-----
+
+## Event listeners
 
 We need to create JavaScript handles to our new elements.
 Add these new lines to the top of the file.
 
-```Javascript
-const newItem = document.getElementById('newItem');
-const addBtn = document.getElementById('addBtn');
-const clearBtn = document.getElementById('clearBtn');
-```
+    const newItem = document.getElementById('newItem');
+    const addBtn = document.getElementById('addBtn');
+    const clearBtn = document.getElementById('clearBtn');
 
 Now we can add a simple event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
 
 Our first version of the event listener can be added at the bottom of the file.
 
-```Javascript
-addBtn.addEventListener('click', ev => {
-  addItem(newItem.value);
-});
-```
+    addBtn.addEventListener('click', ev => {
+      addItem(newItem.value);
+    });
 
 Type some text into the input and click the add button. This works pretty well but it has some problems.
 
@@ -199,28 +190,29 @@ Type some text into the input and click the add button. This works pretty well b
 
 We need to add a few lines of code to smooth out this interaction.
 
+-----
+
+## Nicer interface
+
 First, we check that the input has some text and only add the item if it does.
 
-```Javascript
-addBtn.addEventListener('click', ev => {
-  if(newItem.value) { //<- this
-    addItem(newItem.value);
-  } //<- and this
-});
-```
+
+    addBtn.addEventListener('click', ev => {
+      if(newItem.value) { //<- this
+        addItem(newItem.value);
+      } //<- and this
+    });
 
 Try it. No more blank entries in our list. Great. But we still add the same value multiple times when we click the button more than once.
 
 So we clear the input by setting its value to `null` each time an item is successfully added to the list.
 
-```Javascript
-addBtn.addEventListener('click', ev => {
-  if(newItem.value) {
-    addItem(newItem.value);
-    newItem.value = null; //<- this
-  }
-});
-```
+    addBtn.addEventListener('click', ev => {
+      if(newItem.value) {
+        addItem(newItem.value);
+        newItem.value = null; //<- this
+      }
+    });
 
 To clear the whole list we add an event listener to the clear button.
 
