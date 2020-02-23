@@ -14,7 +14,6 @@ First we will get a very basic list working so we can add items to our list usin
 
 Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
 This list element will become our shopping list.
-Give the list the id `shopping` so we can select it by id.
 
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
@@ -41,7 +40,9 @@ Your code should look something like this.
 </html>
 ```
 
+Give the list the id `shopping` so we can select it by id.
 
+-----
 
 
 
