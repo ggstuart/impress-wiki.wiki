@@ -4,13 +4,23 @@
 
 -----
 
-## Build a list
+
+
+
+
+## 1.Build a list
 
 First we will get a very basic list working so we can add items to our list using javascript code.
 
 Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
 This list element will become our shopping list.
-The list is given the id `shopping` so we can select it by id.
+Give the list the id `shopping` so we can select it by id.
+
+[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
+
+-----
+
+Your code should look something like this.
 
 ```html
 <!doctype html>
@@ -31,11 +41,11 @@ The list is given the id `shopping` so we can select it by id.
 </html>
 ```
 
-[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
------
 
-## Adding items
+
+
+## 2. Adding items
 
 Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add items to the list.
 
@@ -58,6 +68,11 @@ It places text in the element using [`node.textContent`][textContent] and finall
 [appendChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild "node.appendChild - MDN"
 
 -----
+
+
+
+
+
 
 ## Testing the `addItem` function
 
@@ -88,6 +103,10 @@ We will use this later to load data from local storage.
 [forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
 
 -----
+
+
+
+
 
 ## Clearing the list
 
