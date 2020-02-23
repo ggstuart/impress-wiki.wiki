@@ -1,14 +1,18 @@
-# Step by step guide to shopping list example
+# Shopping list example
+
+## A step-by-step guide
+
+----
 
 ## Build a list
 
 First we will get a very basic list working so we can add items to our list using javascript code.
 
-We start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
+Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
 This list element will become our shopping list.
 The list is given the id `shopping` so we can select it by id.
 
-<pre><code class="language-html">
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -25,7 +29,7 @@ The list is given the id `shopping` so we can select it by id.
   <script src="js/shopping.js"></script>
 </body>
 </html>
-</code></pre>
+```
 
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
@@ -67,16 +71,19 @@ We can also add multiple items from an array using [`Array.prototype.forEach`][f
 This is a method available on all arrays, it takes a callback function as an argument.
 Each item of the array is passed in turn as an argument into the callback function.
 
-
-    const list = ['rice', 'pasta', 'tea', 'coffee'];
-    list.forEach(item => {
-      addItem(item);
-    });
+    function addList(list) {
+      list.forEach(item => {
+        addItem(item);
+      });
+    }
+    addList(['rice', 'pasta', 'tea', 'coffee']);
 
 [`Array.prototype.forEach`][forEach] is useful for conducting arbitrary operations.
 The argument (`item` in this case, but any name is allowed) is set to the value of each element in turn.
 In this case, we simply call the `addItem` method with each item in the list.
 So `addItem` is called four times, once for each value.
+
+We will use this later to load data from local storage.
 
 [forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
 
@@ -103,17 +110,8 @@ Using a [`while` loop][while] we call [`Node.firstChild`][firstChild] to identif
 
 Calling this function in the console now clears the list as expected.
 
-Finally, tidy up the whole lot by wrapping the list generation code in a reusable function.
 
-    function renderList(list) {
-      list.forEach(item => {
-        addItem(item);
-      });
-    }
-
-We will use this later to load data from local storage.
-
-In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `renderList()`).
+In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `addList()`).
 
 [while]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while "while - MDN"
 [firstChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/firstChild "Node.firstChild - MDN"
@@ -337,12 +335,12 @@ For this, we add an event listener to the window event handler [DOMContentLoaded
 window.addEventListener('DOMContentLoaded', ev => {
   const shoppingList = localStorage.getItem('shopping-list');
   if(shoppingList) {
-    renderList(shoppingList.split(','));
+    addList(shoppingList.split(','));
   }
 });
 ```
 
-We extract the data from local storage as a comma-separated string. To convert this to an array we use the [String.prototype.split][String.prototype.split] method and pass the resultant array into our `renderList()` function.
+We extract the data from local storage as a comma-separated string. To convert this to an array we use the [String.prototype.split][String.prototype.split] method and pass the resultant array into our `addList()` function.
 
 Now the list will be remembered even if we close the page and open it again.
 
