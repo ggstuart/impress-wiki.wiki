@@ -110,19 +110,11 @@ We will use this later to load data from local storage.
 
 
 
-## 3. Clearing the list (1)
+## 3. Clearing the list
 
 We need a function to clear the entire list.
-We could do this by replacing the content of the list element with an empty string.
 
-    function clearList() {
-      listElement.innerHTML = "";
-    }
-
-
-## 3. Clearing the list (2)
-
-However, its more efficient to loop over the DOM and remove each element in turn.
+We can do this by looping over the DOM and removing each element in turn.
 
     function clearList() {
       while(listElement.firstChild) {
