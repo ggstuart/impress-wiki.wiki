@@ -79,25 +79,19 @@ It places text in the element using [`node.textContent`][textContent] and finall
 
 We can now add items by calling our function. Try this in the console.
 
-
     addItem('rice');
     addItem('pasta');
 
 We can also add multiple items from an array using [`Array.prototype.forEach`][forEach].
-This is a method available on all arrays, it takes a callback function as an argument.
-Each item of the array is passed in turn as an argument into the callback function.
 
     function addList(list) {
-      list.forEach(item => {
-        addItem(item);
-      });
+      list.forEach(addItem);
     }
     addList(['rice', 'pasta', 'tea', 'coffee']);
 
 [`Array.prototype.forEach`][forEach] is useful for conducting arbitrary operations.
-The argument (`item` in this case, but any name is allowed) is set to the value of each element in turn.
-In this case, we simply call the `addItem` method with each item in the list.
-So `addItem` is called four times, once for each value.
+Each element in the list is passed, one at a time, into the callback.
+So in this case, `addItem()` is called four times, once for each value.
 
 We will use this later to load data from local storage.
 
