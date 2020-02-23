@@ -15,6 +15,13 @@ First we will get a very basic list working so we can add items to our list usin
 Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
 This list element will become our shopping list.
 
+'''html
+<header>
+  <h1>Shopping list</h1>
+</header>
+<ul id="shopping"></ul>
+'''
+
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
 -----
