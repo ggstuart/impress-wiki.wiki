@@ -15,12 +15,12 @@ First we will get a very basic list working so we can add items to our list usin
 Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
 This list element will become our shopping list.
 
-'''html
+```html
 <header>
   <h1>Shopping list</h1>
 </header>
 <ul id="shopping"></ul>
-'''
+```
 
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
@@ -110,7 +110,7 @@ We will use this later to load data from local storage.
 
 
 
-## Clearing the list
+## 3. Clearing the list (1)
 
 We need a function to clear the entire list.
 We could do this by replacing the content of the list element with an empty string.
@@ -118,6 +118,9 @@ We could do this by replacing the content of the list element with an empty stri
     function clearList() {
       listElement.innerHTML = "";
     }
+
+
+## 3. Clearing the list (2)
 
 However, its more efficient to loop over the DOM and remove each element in turn.
 
@@ -131,9 +134,6 @@ Using a [`while` loop][while] we call [`Node.firstChild`][firstChild] to identif
 
 Calling this function in the console now clears the list as expected.
 
-
-In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `addList()`).
-
 [while]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/while "while - MDN"
 [firstChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/firstChild "Node.firstChild - MDN"
 [removeChild]: https://developer.mozilla.org/en-US/docs/Web/API/Node/removeChild "Node.removeChild - MDN"
@@ -142,6 +142,9 @@ In your javascript file you should now have one variable declaration (`listEleme
 
 
 ## Add some interaction
+
+
+In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `addList()`).
 
 Now we have the tools to add items and clear the list, we need to build a simple user interface.
 
