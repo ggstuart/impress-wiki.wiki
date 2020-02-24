@@ -215,16 +215,18 @@ Try it. Now one item is added and clicking again does nothing.
 
 ## 3. Clearing the list
 
+Now we can add items but they cannot be removed.
 We need a function to clear the entire list.
 
 We can do this by looping over the DOM and removing each element in turn.
 
-    function clearList() {
-      while(listElement.firstChild) {
-        listElement.removeChild(listElement.firstChild);
-      }
-    }
-
+```javascript
+function clearList() {
+  while(listElement.firstChild) {
+    listElement.removeChild(listElement.firstChild);
+  }
+}
+```
 Using a [`while`][while] loop we call [`Node.firstChild`][firstChild] to identify the next element and [`Node.removeChild`][removeChild] to remove each element in turn.
 
 Calling this function in the console now clears the list as expected.
@@ -238,18 +240,29 @@ Calling this function in the console now clears the list as expected.
 
 ## Add some interaction
 
-Now we can build a simple user interface to add items (using `addItem()`) and to clear the list (using `clearList()`).
-
+Now we can build a simple user interface to clear the list using the `clearList()` function.
 
 Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 
 ```html
 <button id="clearBtn">clear</button>
 ```
+To clear the whole list we add an event listener to the clear button.
 
-Wrap the list and these new elements in a `main` element.
+```Javascript
+clearBtn.addEventListener('click', ev => {
+  clearList();
+});
+```
+
+Try it.
+We now have a very basic working list.
+
+
 
 -----
+
+Wrap the list and these new elements in a `main` element.
 
 Your `index.html` file should now look like this.
 
@@ -277,28 +290,10 @@ Your `index.html` file should now look like this.
 </html>
 ```
 
------
-
-## Event listeners
-
-We need to create JavaScript handles to our new elements.
-
-    const clearBtn = document.getElementById('clearBtn');
-
 
 -----
 
 
-To clear the whole list we add an event listener to the clear button.
-
-```Javascript
-clearBtn.addEventListener('click', ev => {
-  clearList();
-});
-```
-
-Try it.
-We now have a very basic working list.
 
 ## Removing individual items
 
