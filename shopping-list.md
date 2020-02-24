@@ -504,8 +504,6 @@ The shopping list app is now fairly functional. However, there are a few scenari
 
 ## Multiple tabs
 
-Think about what happens when the app is opened in two tabs simultaneously.
-
 Try this:
 
 1. Open the shopping list in a browser tab and add a few items
@@ -513,9 +511,7 @@ Try this:
 3. Close the original tab.
 4. Open the shopping list again.
 
-What happened to your latest additions?
-
-Try to implement an improvement to avoid this problem.
+What happened to your latest additions? Try to implement an improvement to avoid this problem.
 
 potential solutions:
  - allow a manual load/save option?
