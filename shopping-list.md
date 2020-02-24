@@ -143,17 +143,20 @@ Calling this function in the console now clears the list as expected.
 
 ## Add some interaction
 
-Now we can build a simple user interface to add items (using `addItem()` and `addList()`) and to clear the list (using `clearList()`).
+Now we can build a simple user interface to add items (using `addItem()`) and to clear the list (using `clearList()`).
 
 Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
 
-
-    <input placeholder="new item" id="newItem">
-    <button id="addBtn">add</button>
+```html
+<input placeholder="new item" id="newItem">
+<button id="addBtn">add</button>
+```
 
 Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 
-    <button id="clearBtn">clear</button>
+```html
+<button id="clearBtn">clear</button>
+```
 
 Wrap the list and these new elements in a `main` element.
 
@@ -161,29 +164,29 @@ Wrap the list and these new elements in a `main` element.
 
 Your `index.html` file should now look like this.
 
-
-    <!doctype html>
-    <html lang="en">
-    <head>
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Shopping list</title>
-      <link rel="stylesheet" href="css/styles.css">
-    </head>
-    <body>
-      <header>
-        <h1>Shopping list</h1>
-      </header>
-      <main>
-        <input placeholder="new item" id="newItem">
-        <button id="addBtn">add</button>
-        <ul id="shopping"></ul>
-        <button id="clearBtn">clear</button>
-      </main>
-      <script src="js/shopping.js"></script>
-    </body>
-    </html>
-
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping list</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Shopping list</h1>
+  </header>
+  <main>
+    <input placeholder="new item" id="newItem">
+    <button id="addBtn">add</button>
+    <ul id="shopping"></ul>
+    <button id="clearBtn">clear</button>
+  </main>
+  <script src="js/shopping.js"></script>
+</body>
+</html>
+```
 
 -----
 
