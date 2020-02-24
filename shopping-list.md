@@ -185,9 +185,7 @@ function addItem(item) {
 };
 ```
 
-We have added a line that returns from the function with no action if the item is [`falsy`][falsy].
-
-Read up on [logical operators][logic] if this doesn't make sense.
+We have added a line that returns from the function with no action if the item is [`falsy`][falsy]. Read up on [logical operators][logic] if this doesn't make sense.
 
 Try it. No more blank entries in our list.
 
