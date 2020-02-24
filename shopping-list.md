@@ -383,12 +383,15 @@ function save() {
   });
   localStorage.setItem('shopping-list', list);
 }
-window.addEventListener('beforeunload', save);
 ```
 
-We convert the `<li>` nodes to an array using the [spread operator][spread] and use [`map`][Array.prototype.map], [textContent][textContent] and [`slice`][String.prototype.slice] to extract the text from each element into an array.
+We convert the `<li>` nodes to an array using the [spread operator][spread] and use [`map`][Array.prototype.map], [`textContent`][textContent] and [`slice`][String.prototype.slice] to extract the text from each element into an array.
 
 We add this as an event listener on the [`onbeforeunload`][onbeforeunload] event.
+
+```javascript
+window.addEventListener('beforeunload', save);
+```
 
 [onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
 [Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
@@ -405,7 +408,7 @@ Lets review what happened.
 
 Note that [`Node.textContent`][textContent] returns the concatenation of the [`textContent`][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of each item.
 
- - We get a [`NodeList`][nodeList] by calling [`childNodes`][childNodes] (`<li>` elements)
+ - We get a [`NodeList`][nodeList] (of the `<li>` elements) by calling [`childNodes`][childNodes]
  - We convert it to an array of nodes using the [`spread`][spread] operator
  - We extract the [`textContent`][textContent] of each item
  - We chop off the trailing "x" with [`slice`][String.prototype.slice]
@@ -423,14 +426,12 @@ Note that [`Node.textContent`][textContent] returns the concatenation of the [`t
 
 ## Loading the list
 
-We now need to read the stored data back into the page when the page loads.
-
-For this, we add an event listener to the [DOMContentLoaded][DOMContentLoaded] event. This event fires once the DOM is completely loaded so we can be sure the list element will be available to populate.
+We now need to read the stored data back into the page when the page loads. For this, we add an event listener to the [`DOMContentLoaded`][DOMContentLoaded] event.
 
 ```Javascript
 function load() {
-  const shoppingList = localStorage.getItem('shopping-list');
-  addList(shoppingList.split(','));
+  const shoppingList = localStorage.getItem('shopping-list').split(',');
+  addList(shoppingList);
 }
 window.addEventListener('DOMContentLoaded', load);
 ```
