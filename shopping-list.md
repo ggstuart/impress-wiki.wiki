@@ -2,6 +2,13 @@
 
 ## A step-by-step guide
 
+In this example we will build a shopping-list app.
+
+We will manage the content of an HTML [unordered list][ulElement] element using javascript code and store the results in [local storage][localStorage].
+
+
+[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
+[localStorage]: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage "local storage - MDN"
 -----
 
 
@@ -10,9 +17,8 @@
 
 ## 1.Build a list
 
-First we will get a very basic list working so we can add items to our list using javascript code.
 
-Start with a blank template and add a simple header and a single [unordered list element][ulElement] (use an ordered list if you want numbering).
+Start with a blank template and add a simple header and a single `<ul>` element (use an `<ol>` if you want numbering).
 This list element will become our shopping list.
 
 ```html
@@ -22,7 +28,6 @@ This list element will become our shopping list.
 <ul id="shopping"></ul>
 ```
 
-[ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
 
 -----
 
@@ -312,7 +317,7 @@ Add a few more styles if you like.
 
 We now have a fairly functional shopping list app. The only problem is that if we close the page or reload it the list data is lost and we begin with a blank list each time.
 
-We will load the list from [local storage][localStorage] on opening the page and save the list back to local storage on closing the page.
+We will load the list from local storage on opening the page and save the list back to local storage on closing the page.
 
 First, we need to save the list to local storage.
 We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
@@ -466,6 +471,5 @@ Try refactoring the code to allow the user to create and manage multiple named l
 
 [spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
 
-[localStorage]: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage "local storage - MDN"
 
 [storageEvent]: https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event "storage event - MDN"
