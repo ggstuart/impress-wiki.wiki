@@ -336,6 +336,8 @@ Even after the `addItem` function has completed, the scope it created, including
 
 The new buttons need to be separated from the item text.
 
+justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
+
 ```css
 li {
   display: flex;
@@ -344,7 +346,6 @@ li {
 
 ```
 
-justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
 This will put the text on the left and the button on the right.
 
 Add a few more styles if you like.
@@ -354,32 +355,47 @@ Add a few more styles if you like.
 
 
 
-## Saving the list
+## Local storage
 
 We now have a fairly functional shopping list app. The only problem is that if we close the page or reload it the list data is lost and we begin with a blank list each time.
 
-We will load the list from local storage on opening the page and save the list back to local storage on closing the page.
+[Local storage][localStorage] allows developers to store small amounts of data in the browser.
+In the next few steps we will save the list to local storage on closing the page and load the list from local storage on opening the page.
+
+We will use:
+
+ - The [DOMContentLoaded][DOMContentLoaded] event (triggered when the page loads)
+ - The [`onbeforeunload`][onbeforeunload] event (triggered before the page is closed)
+
+ [onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
+ [DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
+[localStorage]: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage "local storage - MDN"
+-----
+
+
+
+# Save
 
 First, we need to save the list to local storage.
 We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
-This even will fire when the window is about to unload its resources in preparation to close the page.
+This event will fire when the window is about to unload its resources in preparation to close the page.
 
 ```Javascript
-window.addEventListener('beforeunload', ev => {
-  const items = [...listElement.childNodes];
-  if(items.length) {
-    const list = items.map(item => {
-      return item.textContent.slice(0, -1);
-    });
-    localStorage.setItem('shopping-list', list);
-  } else {
-    localStorage.removeItem('shopping-list');
-  }
-});
-
+function save() {
+  const list = [...listElement.childNodes].map(item => {
+    return item.textContent.slice(0, -1);
+  });
+  localStorage.setItem('shopping-list', list);
+}
+window.addEventListener('beforeunload', save);
 ```
 
-Here we are extracting our item data from the DOM.
+
+-----
+
+# The `save()` function
+
+The save function extracts our item data from the DOM and stores it in.
 
 First, we convert the list child nodes to an array using the [spread operator][spread]. Then we check the length of the array. If the array is empty then we delete our local storage record.
 
@@ -502,10 +518,6 @@ Try refactoring the code to allow the user to create and manage multiple named l
 [String.prototype.slice]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice "String.prototype.slice - MDN"
 
 [textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "Node.textContent - MDN"
-
-[onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
-
-[DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
 
 
 [spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
