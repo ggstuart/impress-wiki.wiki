@@ -31,7 +31,7 @@ In the `<body>` element, add a simple `<header>` and a single `<ul>` element.
 
 This list element will become our shopping list.
 Use an `<ol>` if you want numbering.
-Add the attribute `id="shopping"` to the list so we can select it using [document.getElementById][getElementById].
+Add the attribute `id="shopping"` to the list so we can select it using [`document.getElementById`][getElementById].
 
 
 [getElementById]: https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById "getElementById - MDN"
@@ -78,7 +78,7 @@ function addItem(item) {
 };
 ```
 
-The function uses [document.createElement][createElement] to create an [`<li>`][li] element.
+The function uses [`document.createElement`][createElement] to create an [`<li>`][li] element.
 It places text in the element using [`node.textContent`][textContent] and finally inserts our new element into the DOM using [`node.appendChild`][appendChild].
 
 [li]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li "The list item element - MDN"
@@ -143,10 +143,7 @@ Calling this function in the console now clears the list as expected.
 
 ## Add some interaction
 
-
-In your javascript file you should now have one variable declaration (`listElement`) and three functions (`addItem()`, `clearList()` and `addList()`).
-
-Now we have the tools to add items and clear the list, we need to build a simple user interface.
+Now we can build a simple user interface to add items (using `addItem()` and `addList()`) and to clear the list (using `clearList()`).
 
 Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
 
