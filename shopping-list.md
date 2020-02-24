@@ -202,10 +202,8 @@ Adapt your event listener like this.
 
 ```JavaScript
 addBtn.addEventListener('click', ev => {
-  if(newItem.value) {
-    addItem(newItem.value);
-    newItem.value = null; //<- this
-  }
+  addItem(newItem.value);
+  newItem.value = null; //<- this
 });
 ```
 
