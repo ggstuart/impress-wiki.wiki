@@ -288,33 +288,6 @@ Spend five minutes adding some styles to make it look reasonable.
 
 -----
 
-## Tidy up the look and feel
-
-At this point you may want to add some styles.
-Begin with something like this.
-
-```css
-body {
-  max-width: 500px;
-  margin: auto;
-}
-ul {
-  padding: 1em 0;
-  margin: 0;
-}
-li {
-  display: flex;
-  justify-content: space-between;
-}
-
-```
-
-We position the body in the center of the page, overwrite the default `ul` padding and margin and justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
-This will put the text on the left and the button on the right.
-
-Add a few more styles if you like.
------
-
 ## Removing individual items
 
 The list is becoming useful but what if we make a mistake and want to remove an item from the list without starting from scratch?
@@ -335,6 +308,8 @@ function addItem(item) {
 We have created a new button for each element and appended it to the list item.
 When we add new items, they now also contain a button which we will use to delete the individual list item.
 
+-----
+
 We need the new button to delete the entire `li` element. For this we use a closure.
 We add an event listener to each button which removes the parent element from the list.
 
@@ -354,6 +329,28 @@ function addItem(item) {
 
 The closure means that the event listener will always have a reference to `itemElement`.
 Even after the `addItem` function has completed, the scope it created, including the `const itemElement` is available to the `deleteButton` event listener.
+
+-----
+
+## Styles
+
+The new buttons need to be separated from the item text.
+
+```css
+li {
+  display: flex;
+  justify-content: space-between;
+}
+
+```
+
+justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
+This will put the text on the left and the button on the right.
+
+Add a few more styles if you like.
+
+-----
+
 
 
 
