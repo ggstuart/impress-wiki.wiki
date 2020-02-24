@@ -97,18 +97,26 @@ It places text in the element using [`node.textContent`][textContent] and finall
 
 We can now add items by calling our function. Try this in the console.
 
-    addItem('rice');
-    addItem('pasta');
+```javascript
+addItem('rice');
+addItem('pasta');
+```
 
 We can also add multiple items from an array using [`Array.prototype.forEach`][forEach].
 
-    function addList(list) {
-      list.forEach(addItem);
-    }
-    addList(['rice', 'pasta', 'tea', 'coffee']);
+```javascript
+function addList(list) {
+  list.forEach(addItem);
+}
+```
 
-So in this case, `addItem()` is called four times, once for each value.
-We will use this later to load data from local storage.
+Add this to your javascript and test it in the console.
+
+```javascript
+addList(['rice', 'pasta', 'tea', 'coffee']);
+```
+`addItem()` is called four times, once for each value.
+
 
 [forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
 
