@@ -49,7 +49,7 @@ function init() {
 
 -----
 
-# loadMultiple function
+# `loadMultiple` function
 
 This is where the 'protocol' is defined.
 It allows for a line-separated list of links to be added at the end of a file.
