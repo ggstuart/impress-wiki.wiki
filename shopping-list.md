@@ -34,7 +34,7 @@ Use an `<ol>` if you want numbering.
 Add the attribute `id="shopping"` to the list so we can select it using [document.getElementById][getElementById].
 
 
-[getElementById] https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById "getElementById - MDN"
+[getElementById]: https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById "getElementById - MDN"
 
 -----
 
