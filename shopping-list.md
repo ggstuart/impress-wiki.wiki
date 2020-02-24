@@ -185,7 +185,7 @@ function addItem(item) {
 };
 ```
 
-We have added a line that returns from the function with no action if the item is [`falsy`][falsy]. Read up on [logical operators][logic] if this doesn't make sense.
+We have added a line that returns from the function with no action if the item is [falsy][falsy]. Read up on [logical operators][logic] if this doesn't make sense.
 
 Try it. No more blank entries in our list.
 
@@ -213,7 +213,7 @@ Try it. Now one item is added and clicking again does nothing.
 
 -----
 
-## 3. Clearing the list
+## 3. Clearing the list (1)
 
 Now we can add items but they cannot be removed.
 We need a function to clear the entire list.
@@ -238,7 +238,7 @@ Calling this function in the console now clears the list as expected.
 -----
 
 
-## Add some interaction
+## Clearing the list (2)
 
 Now we can build a simple user interface to clear the list using the `clearList()` function.
 
@@ -247,6 +247,7 @@ Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 ```html
 <button id="clearBtn">clear</button>
 ```
+
 To clear the whole list we add an event listener to the clear button.
 
 ```Javascript
@@ -262,19 +263,14 @@ We now have a very basic working list.
 
 -----
 
+# Review
+
+
 Wrap the list and these new elements in a `main` element.
 
-Your `index.html` file should now look like this.
+The `<body>` of your `index.html` file should now look like this.
 
 ```html
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shopping list</title>
-  <link rel="stylesheet" href="css/styles.css">
-</head>
 <body>
   <header>
     <h1>Shopping list</h1>
@@ -287,13 +283,37 @@ Your `index.html` file should now look like this.
   </main>
   <script src="js/shopping.js"></script>
 </body>
-</html>
 ```
 
 
 -----
 
+## Tidy up the look and feel
 
+At this point you may want to add some styles.
+Begin with something like this.
+
+```css
+body {
+  max-width: 500px;
+  margin: auto;
+}
+ul {
+  padding: 1em 0;
+  margin: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+}
+
+```
+
+We position the body in the center of the page, overwrite the default `ul` padding and margin and justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
+This will put the text on the left and the button on the right.
+
+Add a few more styles if you like.
+-----
 
 ## Removing individual items
 
@@ -335,31 +355,6 @@ function addItem(item) {
 The closure means that the event listener will always have a reference to `itemElement`.
 Even after the `addItem` function has completed, the scope it created, including the `const itemElement` is available to the `deleteButton` event listener.
 
-## Tidy up the look and feel
-
-At this point you may want to add some styles.
-Begin with something like this.
-
-```css
-body {
-  max-width: 500px;
-  margin: auto;
-}
-ul {
-  padding: 1em 0;
-  margin: 0;
-}
-li {
-  display: flex;
-  justify-content: space-between;
-}
-
-```
-
-We position the body in the center of the page, overwrite the default `ul` padding and margin and justify the `<li>` element content using `display: flex` and `justify-content: space-between`.
-This will put the text on the left and the button on the right.
-
-Add a few more styles if you like.
 
 
 ## Saving the list
