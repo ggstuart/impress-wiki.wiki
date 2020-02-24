@@ -110,7 +110,7 @@ function addList(list) {
 }
 ```
 
-Add this to your javascript and test it in the console.
+Add the `addList` function to your javascript and test it in the console.
 
 ```javascript
 addList(['rice', 'pasta', 'tea', 'coffee']);
@@ -129,6 +129,8 @@ addList(['rice', 'pasta', 'tea', 'coffee']);
 
 ## User interface for `addItem`
 
+We need to give the user access to these functions.
+
 Above the list, add two elements:
 - an input element with `id="newItem"` and `placeholder="new item"`
 - a button with `id="addBtn"` and `"add"` as the content.
@@ -138,27 +140,22 @@ Above the list, add two elements:
 <button id="addBtn">add</button>
 ```
 
-The user will type an item into the input and submit it to the list with the button.
+The user will type an item name into the `newItem` input and submit it to the list with the `addBtn` button.
 
 -----
 
 
 ## Event listener for `addItem`
 
-Add these new lines to the top of the file.
-
-```JavaScript
-const newItem = document.getElementById('newItem');
-const addBtn = document.getElementById('addBtn');
-```
-
 Add a simple event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
 
 Our first version of the event listener can be added at the bottom of the file.
 
-    addBtn.addEventListener('click', ev => {
-      addItem(newItem.value);
-    });
+```javascript
+addBtn.addEventListener('click', ev => {
+  addItem(newItem.value);
+});
+```
 
 Type some text into the input and click the add button. This works pretty well but it has some problems.
 
@@ -166,6 +163,8 @@ Type some text into the input and click the add button. This works pretty well b
 - What happens when we click the add button more than once?
 
 We need to add a few lines of code to smooth out this interaction.
+
+[addEventListener]: https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener "AddEventListener - MDN"
 
 -----
 
@@ -484,8 +483,6 @@ Think about how you might allow for multiple shopping lists to be stored and man
 What user interface changes would be required?
 
 Try refactoring the code to allow the user to create and manage multiple named lists.
-
-[addEventListener]: https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener "AddEventListener - MDN"
 
 [Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
 
