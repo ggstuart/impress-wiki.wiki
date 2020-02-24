@@ -402,11 +402,11 @@ We add this as an event listener on the [`onbeforeunload`][onbeforeunload] event
 
 ## Reviewing the `save()` function
 
-Note that [`Node.textContent`][textContent] returns the concatenation of the [textContent][textContent] of every child node. So we need to remove the extra 'x' from the delete button which is concatenated to the end of our string.
+Note that [`Node.textContent`][textContent] returns the concatenation of the [`textContent`][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of each item.
 
  - We get a [`NodeList`][nodeList] by calling [`childNodes`][childNodes] (`<li>` elements)
- - We convert it to an array of nodes using the [spread][spread] operator
- - We extract the [`textContent'][textContent] of each item
+ - We convert it to an array of nodes using the [`spread`][spread] operator
+ - We extract the [`textContent`][textContent] of each item
  - We chop off the trailing "x" with [`slice`][String.prototype.slice]
  - We map these to a new `Array` using [`map`][Array.prototype.map]
 
