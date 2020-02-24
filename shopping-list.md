@@ -15,7 +15,7 @@ We will manage the content of an HTML unordered list ([`<ul>`][ulElement]) eleme
 
 
 
-## 1.Build a list
+## Build a list
 
 
 Start with a blank template. Add a `<link>` to a stylesheet in the `<head>` and place a script just before the closing `</body>` tag.
@@ -64,7 +64,7 @@ Your `index.html` should look something like this.
 
 
 
-## 2. Adding items
+## Adding items
 
 Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add an item to the list.
 
@@ -213,7 +213,7 @@ Try it. Now one item is added and clicking again does nothing.
 
 -----
 
-## 3. Clearing the list (1)
+## Clearing the list (1)
 
 Now we can add items but they cannot be removed.
 We need a function to clear the entire list.
