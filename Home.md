@@ -16,9 +16,20 @@ The really interesting thing is that it can be used to compose presentations out
 
 So there is always only one version of a 'snippet'.
 
+-----
+# Linked slides
+
+All the text you have seen so far is stored in the 'home.md' file of the default wiki.
+
+But this is the last slide in that file.
+
+The rest of the presentation is defined as a set of links which are parsed out of the file and rendered seamlessly into the document.
+
 =====wiki-links=====
 
 test-presentation
 another-test
 
 =====wiki-links=====
+
+What if I put stuff here?
