@@ -19,14 +19,14 @@ So there is always only one version of a 'snippet'.
 -----
 ## Linked slides
 
-All the text you have seen so far is stored in the 'home.md' file of the default wiki.
+All the text you have seen so far is stored in the [`Home.md`](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/Home.md) file of the [default wiki](https://ggstuart.github.io/impress-wiki).
 
 But this is the last slide in that file.
 
 The rest of the presentation is defined as a set of links which are parsed out of the file and rendered seamlessly into the document.
 
-- [`test-presentation.md`](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/test-presentation.md.md)
-- [`another-test.md`](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/another-test.md.md)
+- [`test-presentation.md`](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/test-presentation.md)
+- [`another-test.md`](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/another-test.md)
 
 
 =====wiki-links=====
