@@ -388,10 +388,9 @@ function save() {
 window.addEventListener('beforeunload', save);
 ```
 
-We convert the `<li>` nodes to an array using the [spread operator][spread] and use [map][Array.prototype.map], [textContent][textContent] and [slice][String.prototype.slice] to extract the text from each element into an array.
+We convert the `<li>` nodes to an array using the [spread operator][spread] and use [`map`][Array.prototype.map], [textContent][textContent] and [`slice`][String.prototype.slice] to extract the text from each element into an array.
 
-We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
-This event will fire when the window is about to unload its resources in preparation to close the page.
+We add this as an event listener on the [`onbeforeunload`][onbeforeunload] event.
 
 [onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
 [Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
@@ -403,7 +402,21 @@ This event will fire when the window is about to unload its resources in prepara
 
 ## Reviewing the `save()` function
 
-Our item text is contained within each list item element along with a delete button. Note that [Node.textContent][textContent] returns the concatenation of the [textContent][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of our string. We remove this with [String.prototype.slice][String.prototype.slice].
+Note that [`Node.textContent`][textContent] returns the concatenation of the [textContent][textContent] of every child node. So we need to remove the extra 'x' from the delete button which is concatenated to the end of our string.
+
+ - We get a [`NodeList`][nodeList] by calling [`childNodes`][childNodes] (`<li>` elements)
+ - We convert it to an array of nodes using the [spread][spread] operator
+ - We extract the [`textContent'][textContent] of each item
+ - We chop off the trailing "x" with [`slice`][String.prototype.slice]
+ - We map these to a new `Array` using [`map`][Array.prototype.map]
+
+
+[nodeList]: https://developer.mozilla.org/en-US/docs/Web/API/NodeList "nodeList - MDN"
+[childNodes]: https://developer.mozilla.org/en-US/docs/Web/API/Node/childNodes "childNodes - MDN"
+[Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
+[String.prototype.slice]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice "String.prototype.slice - MDN"
+[textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "Node.textContent - MDN"
+[spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
 
 -----
 
@@ -516,10 +529,5 @@ Try refactoring the code to allow the user to create and manage multiple named l
 
 
 [String.prototype.split]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split "String.prototype.split - MDN"
-
-
-
-
-
 
 [storageEvent]: https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event "storage event - MDN"
