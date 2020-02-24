@@ -25,11 +25,13 @@ But this is the last slide in that file.
 
 The rest of the presentation is defined as a set of links which are parsed out of the file and rendered seamlessly into the document.
 
+- [`test-presentation.md`][https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/test-presentation.md.md]
+- [`another-test.md`][https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/another-test.md.md]
+
+
 =====wiki-links=====
 
 test-presentation
 another-test
 
 =====wiki-links=====
-
-What if I put stuff here?
