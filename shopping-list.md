@@ -402,6 +402,9 @@ We add this as an event listener on the [`onbeforeunload`][onbeforeunload] event
 
 ## Reviewing the `save()` function
 
+We did a lot in those few lines of code.
+Lets review what happened.
+
 Note that [`Node.textContent`][textContent] returns the concatenation of the [`textContent`][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of each item.
 
  - We get a [`NodeList`][nodeList] by calling [`childNodes`][childNodes] (`<li>` elements)
