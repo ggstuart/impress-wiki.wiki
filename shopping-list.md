@@ -129,7 +129,9 @@ addList(['rice', 'pasta', 'tea', 'coffee']);
 
 ## User interface for `addItem`
 
-Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
+Above the list, add two elements:
+- an input element with `id="newItem"` and `placeholder="new item"`
+- a button with `id="addBtn"` and `"add"` as the content.
 
 ```html
 <input placeholder="new item" id="newItem">
