@@ -168,6 +168,43 @@ We need to add a few lines of code to smooth out this interaction.
 
 -----
 
+## Nicer interface (1)
+
+First, we check that the input has some text and only add the item if it does.
+
+```JavaScript
+addBtn.addEventListener('click', ev => {
+  if(newItem.value) { //<- this
+    addItem(newItem.value);
+  } //<- and this
+});
+```
+
+Try it. No more blank entries in our list.
+
+-----
+
+## Nicer interface (2)
+
+However, the same value is added multiple times if we click the button more than once.
+
+Adapt your event listener like this.
+
+```JavaScript
+addBtn.addEventListener('click', ev => {
+  if(newItem.value) {
+    addItem(newItem.value);
+    newItem.value = null; //<- this
+  }
+});
+```
+
+Now we clear the input by setting its value to `null` each time an item is successfully added to the list.
+
+Try it. Now one item is added and clicking again does nothing.
+
+-----
+
 ## 3. Clearing the list
 
 We need a function to clear the entire list.
@@ -243,27 +280,6 @@ We need to create JavaScript handles to our new elements.
 
 -----
 
-## Nicer interface
-
-First, we check that the input has some text and only add the item if it does.
-
-
-    addBtn.addEventListener('click', ev => {
-      if(newItem.value) { //<- this
-        addItem(newItem.value);
-      } //<- and this
-    });
-
-Try it. No more blank entries in our list. Great. But we still add the same value multiple times when we click the button more than once.
-
-So we clear the input by setting its value to `null` each time an item is successfully added to the list.
-
-    addBtn.addEventListener('click', ev => {
-      if(newItem.value) {
-        addItem(newItem.value);
-        newItem.value = null; //<- this
-      }
-    });
 
 To clear the whole list we add an event listener to the clear button.
 
