@@ -374,9 +374,9 @@ We will use:
 
 
 
-# Save
+## Save
 
-First, we need a function to extract our item data from the DOM and stores it in localStorage.
+First, we need a function to extract our item data from the DOM and store them in localStorage.
 
 ```Javascript
 function save() {
@@ -387,6 +387,7 @@ function save() {
 }
 window.addEventListener('beforeunload', save);
 ```
+
 We convert the `<li>` nodes to an array using the [spread operator][spread] and use [map][Array.prototype.map], [textContent][textContent] and [slice][String.prototype.slice] to extract the text from each element into an array.
 
 We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
@@ -400,25 +401,24 @@ This event will fire when the window is about to unload its resources in prepara
 
 -----
 
-# The `save()` function
-
-
+## Reviewing the `save()` function
 
 Our item text is contained within each list item element along with a delete button. Note that [Node.textContent][textContent] returns the concatenation of the [textContent][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of our string. We remove this with [String.prototype.slice][String.prototype.slice].
 
+-----
+
 ## Loading the list
 
-With the list data from previous session stored in local storage we now just need to read these data back into the page when the page loads.
+We now need to read the stored data back into the page when the page loads.
 
-For this, we add an event listener to the window event handler [DOMContentLoaded][DOMContentLoaded] event. This event fires once the DOM is completely loaded so we can be sure the list element will be available.
+For this, we add an event listener to the [DOMContentLoaded][DOMContentLoaded] event. This event fires once the DOM is completely loaded so we can be sure the list element will be available to populate.
 
 ```Javascript
-window.addEventListener('DOMContentLoaded', ev => {
+function load() {
   const shoppingList = localStorage.getItem('shopping-list');
-  if(shoppingList) {
-    addList(shoppingList.split(','));
-  }
-});
+  addList(shoppingList.split(','));
+}
+window.addEventListener('DOMContentLoaded', load);
 ```
 
 We extract the data from local storage as a comma-separated string. To convert this to an array we use the [String.prototype.split][String.prototype.split] method and pass the resultant array into our `addList()` function.
