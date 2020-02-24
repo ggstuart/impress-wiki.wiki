@@ -170,18 +170,30 @@ We need to add a few lines of code to smooth out this interaction.
 
 ## Nicer interface (1)
 
-First, we check that the input has some text and only add the item if it does.
+First, we need to avoid adding blank items.
+
+
+We do this in the `addItem` function.
+When we add an item we need to check that the item isn't blank.
 
 ```JavaScript
-addBtn.addEventListener('click', ev => {
-  if(newItem.value) { //<- this
-    addItem(newItem.value);
-  } //<- and this
-});
+function addItem(item) {
+  if(!item) return; // <- this is new
+  const itemElement = document.createElement('li');
+  itemElement.textContent = item;
+  listElement.appendChild(itemElement);
+};
 ```
+
+We have added a line that returns from the function with no action if the item is [`falsy`][falsy].
+
+Read up on [logical operators][logic] if this doesn't make sense.
 
 Try it. No more blank entries in our list.
 
+
+[falsy]: https://developer.mozilla.org/en-US/docs/Glossary/Falsy "Falsy - MDN"
+[logic]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators "Logical operators - MDN"
 -----
 
 ## Nicer interface (2)
