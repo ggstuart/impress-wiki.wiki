@@ -118,6 +118,47 @@ We will use this later to load data from local storage.
 
 
 
+
+## User interface for `addItem`
+
+Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
+
+```html
+<input placeholder="new item" id="newItem">
+<button id="addBtn">add</button>
+```
+
+The user will type an item into the input and submit it to the list with the button.
+
+-----
+
+
+## Event listener for `addItem`
+
+Add these new lines to the top of the file.
+
+```JavaScript
+const newItem = document.getElementById('newItem');
+const addBtn = document.getElementById('addBtn');
+```
+
+Add a simple event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
+
+Our first version of the event listener can be added at the bottom of the file.
+
+    addBtn.addEventListener('click', ev => {
+      addItem(newItem.value);
+    });
+
+Type some text into the input and click the add button. This works pretty well but it has some problems.
+
+- What happens when the input is blank?
+- What happens when we click the add button more than once?
+
+We need to add a few lines of code to smooth out this interaction.
+
+-----
+
 ## 3. Clearing the list
 
 We need a function to clear the entire list.
@@ -130,7 +171,7 @@ We can do this by looping over the DOM and removing each element in turn.
       }
     }
 
-Using a [`while` loop][while] we call [`Node.firstChild`][firstChild] to identify the next element and [`Node.removeChild`][removeChild] to remove each element in turn.
+Using a [`while`][while] loop we call [`Node.firstChild`][firstChild] to identify the next element and [`Node.removeChild`][removeChild] to remove each element in turn.
 
 Calling this function in the console now clears the list as expected.
 
@@ -145,12 +186,6 @@ Calling this function in the console now clears the list as expected.
 
 Now we can build a simple user interface to add items (using `addItem()`) and to clear the list (using `clearList()`).
 
-Above the list, add an input element with `id="newItem"` and placeholder "new item" and a button with `id="addBtn"` and "add" as the content.
-
-```html
-<input placeholder="new item" id="newItem">
-<button id="addBtn">add</button>
-```
 
 Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 
@@ -193,26 +228,9 @@ Your `index.html` file should now look like this.
 ## Event listeners
 
 We need to create JavaScript handles to our new elements.
-Add these new lines to the top of the file.
 
-    const newItem = document.getElementById('newItem');
-    const addBtn = document.getElementById('addBtn');
     const clearBtn = document.getElementById('clearBtn');
 
-Now we can add a simple event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
-
-Our first version of the event listener can be added at the bottom of the file.
-
-    addBtn.addEventListener('click', ev => {
-      addItem(newItem.value);
-    });
-
-Type some text into the input and click the add button. This works pretty well but it has some problems.
-
-- What happens when the input is blank?
-- What happens when we click the add button more than once?
-
-We need to add a few lines of code to smooth out this interaction.
 
 -----
 
