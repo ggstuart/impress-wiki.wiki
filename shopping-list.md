@@ -251,9 +251,7 @@ Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 To clear the whole list we add an event listener to the clear button.
 
 ```Javascript
-clearBtn.addEventListener('click', ev => {
-  clearList();
-});
+clearBtn.addEventListener('click', clearList);
 ```
 
 Try it.
