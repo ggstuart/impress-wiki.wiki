@@ -11,4 +11,4 @@ Just two slides.
 
 Try this, its my first attempt at putting lab materials in this format.
 
-[shopping-list lab](https://ggstuart.github.io/impress-wiki/?file=shopping-list)
+[shopping-list lab](?file=shopping-list)
