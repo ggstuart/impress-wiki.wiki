@@ -10,14 +10,14 @@ With impress-wiki you can host web presentations via a github wiki.
 
 Good question.
 
-Tha main reason is that it allows us to focus on content when content is important and focus on layout and design when that is important.
+The main reason is that it allows us to focus on content when content is important and focus on layout and design when that is important.
 
 The really interesting thing is that it can be used to compose presentations out of smaller pieces which can be maintained independently.
 
 So there is always only one version of a 'snippet'.
 
 -----
-# Linked slides
+## Linked slides
 
 All the text you have seen so far is stored in the 'home.md' file of the default wiki.
 
