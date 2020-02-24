@@ -4,7 +4,7 @@
 
 In this example we will build a shopping-list app.
 
-We will manage the content of an HTML [unordered list][ulElement] element using javascript code and store the results in [local storage][localStorage].
+We will manage the content of an HTML unordered list ([`<ul>`][ulElement]) element using javascript code and store the results in [local storage][localStorage].
 
 
 [ulElement]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul "The unordered list element - MDN"
@@ -66,19 +66,19 @@ Your `index.html` should look something like this.
 
 ## 2. Adding items
 
-Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add items to the list.
+Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add an item to the list.
 
+```javascript
+const listElement = document.getElementById('shopping');
 
-    const listElement = document.getElementById('shopping');
+function addItem(item) {
+  const itemElement = document.createElement('li');
+  itemElement.textContent = item;
+  listElement.appendChild(itemElement);
+};
+```
 
-    function addItem(item) {
-      const itemElement = document.createElement('li');
-      itemElement.textContent = item;
-      listElement.appendChild(itemElement);
-    };
-
-
-The function uses [`document.createElement`][createElement] to create an [`li`][li] element.
+The function uses [document.createElement][createElement] to create an [`<li>`][li] element.
 It places text in the element using [`node.textContent`][textContent] and finally inserts our new element into the DOM using [`node.appendChild`][appendChild].
 
 [li]: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li "The list item element - MDN"
@@ -107,10 +107,7 @@ We can also add multiple items from an array using [`Array.prototype.forEach`][f
     }
     addList(['rice', 'pasta', 'tea', 'coffee']);
 
-[`Array.prototype.forEach`][forEach] is useful for conducting arbitrary operations.
-Each element in the list is passed, one at a time, into the callback.
 So in this case, `addItem()` is called four times, once for each value.
-
 We will use this later to load data from local storage.
 
 [forEach]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach "Array.prototype.forEach - MDN"
