@@ -20,7 +20,7 @@ We will manage the content of an HTML unordered list ([`<ul>`][ulElement]) eleme
 
 Start with a blank template. Add a `<link>` to a stylesheet in the `<head>` and place a script just before the closing `</body>` tag.
 
-In the `<body>` element, add a simple `<header>` and a single `<ul>` element.
+In the `<body>` element, add a `<header>` and a single `<ul>` element.
 
 ```html
 <header>
@@ -66,7 +66,7 @@ Your `index.html` should look something like this.
 
 ## Adding items
 
-Now in the linked file `js/shopping.js` we can get a handle to the list and write a simple function to add an item to the list.
+Now in the linked file `js/shopping.js` we can get a handle to the list and write a function to add an item to the list.
 
 ```javascript
 const listElement = document.getElementById('shopping');
@@ -147,7 +147,7 @@ The user will type an item name into the `newItem` input and submit it to the li
 
 ## Event listener for `addItem`
 
-Add a simple event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
+Add an event listener (using [`addEventListener`][addEventListener]) to our 'add' button to insert a new element into our list based on the input value.
 
 Our first version of the event listener can be added at the bottom of the file.
 
@@ -240,7 +240,7 @@ Calling this function in the console now clears the list as expected.
 
 ## Clearing the list (2)
 
-Now we can build a simple user interface to clear the list using the `clearList()` function.
+Now we can build a user interface to clear the list using the `clearList()` function.
 
 Below the list, add a button with `id="clearBtn"` and "clear" as the content.
 
@@ -459,7 +459,7 @@ newItem.addEventListener("keyup", ev => {
 });
 ```
 
-The handler is very simple. If the enter key (keyCode 13) is being released then we call `addBtn.click()` to trigger the previously defined event handler for adding an item.
+If the enter key (keyCode 13) is being released then we call `addBtn.click()` to trigger the previously defined event handler for adding an item.
 
 So now it is possible to add multiple items to the list without leaving the keyboard.
 
