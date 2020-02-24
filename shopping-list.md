@@ -364,11 +364,11 @@ In the next few steps we will save the list to local storage on closing the page
 
 We will use:
 
- - The [DOMContentLoaded][DOMContentLoaded] event (triggered when the page loads)
+ - The [`DOMContentLoaded`][DOMContentLoaded] event (triggered when the page loads)
  - The [`onbeforeunload`][onbeforeunload] event (triggered before the page is closed)
 
- [onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
- [DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
+[onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
+[DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
 [localStorage]: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage "local storage - MDN"
 -----
 
@@ -376,9 +376,7 @@ We will use:
 
 # Save
 
-First, we need to save the list to local storage.
-We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
-This event will fire when the window is about to unload its resources in preparation to close the page.
+First, we need a function to extract our item data from the DOM and stores it in localStorage.
 
 ```Javascript
 function save() {
@@ -389,17 +387,22 @@ function save() {
 }
 window.addEventListener('beforeunload', save);
 ```
+We convert the `<li>` nodes to an array using the [spread operator][spread] and use [map][Array.prototype.map], [textContent][textContent] and [slice][String.prototype.slice] to extract the text from each element into an array.
 
+We do this in an event listener we add to the window event handler [`onbeforeunload`][onbeforeunload] event.
+This event will fire when the window is about to unload its resources in preparation to close the page.
+
+[onbeforeunload]: https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload "beforeunload event - MDN"
+[Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
+[String.prototype.slice]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice "String.prototype.slice - MDN"
+[textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "Node.textContent - MDN"
+[spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
 
 -----
 
 # The `save()` function
 
-The save function extracts our item data from the DOM and stores it in.
 
-First, we convert the list child nodes to an array using the [spread operator][spread]. Then we check the length of the array. If the array is empty then we delete our local storage record.
-
-If the list contains data then we extract the item text into an array using the [Array.prototype.map][Array.prototype.map] function. We call [Node.textContent][textContent] and [String.prototype.slice][String.prototype.slice] on each list element within the callback.
 
 Our item text is contained within each list item element along with a delete button. Note that [Node.textContent][textContent] returns the concatenation of the [textContent][textContent] of every child node. So we get an extra 'x' from the delete button concatenated to the end of our string. We remove this with [String.prototype.slice][String.prototype.slice].
 
@@ -511,16 +514,12 @@ What user interface changes would be required?
 
 Try refactoring the code to allow the user to create and manage multiple named lists.
 
-[Array.prototype.map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map "Array.prototype.map - MDN"
 
 [String.prototype.split]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split "String.prototype.split - MDN"
 
-[String.prototype.slice]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/slice "String.prototype.slice - MDN"
-
-[textContent]: https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent "Node.textContent - MDN"
 
 
-[spread]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax "spread syntax - MDN"
+
 
 
 [storageEvent]: https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event "storage event - MDN"
