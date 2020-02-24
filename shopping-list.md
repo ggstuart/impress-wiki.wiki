@@ -267,7 +267,6 @@ We now have a very basic working list.
 
 
 Wrap the list and these new elements in a `main` element.
-
 The `<body>` of your `index.html` file should now look like this.
 
 ```html
@@ -285,6 +284,7 @@ The `<body>` of your `index.html` file should now look like this.
 </body>
 ```
 
+Spend five minutes adding some styles to make it look reasonable.
 
 -----
 
