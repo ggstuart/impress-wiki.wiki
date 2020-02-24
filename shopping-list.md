@@ -434,11 +434,16 @@ function load() {
 window.addEventListener('DOMContentLoaded', load);
 ```
 
-We extract the data from local storage as a comma-separated string. To convert this to an array we use the [String.prototype.split][String.prototype.split] method and pass the resultant array into our `addList()` function.
+The data comes from local storage as a comma-separated string.
+We convert this to an array using the [`split`][split] method and pass the resultant array into our `addList()` function.
 
 Now the list will be remembered even if we close the page and open it again.
 
-## Upgrade the interface
+[DOMContentLoaded]: https://developer.mozilla.org/en-US/docs/Web/API/Window/DOMContentLoaded_event "DOMContentLoaded event - MDN"
+[split]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split "String.prototype.split - MDN"
+-----
+
+## Upgrade the interface (1)
 
 The list is nice and all but if you want to write a long list then you have to flip between using the keyboard to type and using the mouse to click. This is annoying and inefficient.
 
@@ -456,22 +461,24 @@ The handler is very simple. If the enter key (keyCode 13) is being released then
 
 So now it is possible to add multiple items to the list without leaving the keyboard.
 
+-----
+
+## Upgrade the interface (2)
+
 Another potential improvement is to allow comma-separated values to be entered into the input and separated out into items on the list.
 
-To do this we can adjust the `addBtn` event listener.
+To do this we can adjust the `addBtn` event listener to call our existing `addList()` function.
 
 ```Javascript
 addBtn.addEventListener('click', ev => {
-  newItem.value.split(',').forEach(v => {
-    if(v) {
-      addItem(v);
-    }
-  });
-  newItem.value = null;
+  addList(newInput.value.split(','));
+  newInput.value = null;
 });
 ```
 
-Now the input value is split into an array of strings and each string is added to the list individually (but only if it contains text). Try this by entering multiple items separated by commas.
+Try this by entering multiple items separated by commas.
+
+-----
 
 ## Tidy up
 
@@ -485,11 +492,13 @@ Now we have a working system we will protect all our code inside a self-executin
 
 This keeps all our variables cleanly outside of the global scope.
 
----
+-----
 
 # Challenges
 
 The shopping list app is now fairly functional. However, there are a few scenarios where it could be frustrating to work with and a few possible improvements.
+
+-----
 
 ## Multiple tabs
 
@@ -498,11 +507,8 @@ Think about what happens when the app is opened in two tabs simultaneously.
 Try this:
 
 1. Open the shopping list in a browser tab and add a few items
-
 2. Open the shopping list in another tab, add a few more items and close the list.
-
 3. Close the original tab.
-
 4. Open the shopping list again.
 
 What happened to your latest additions?
@@ -514,6 +520,9 @@ potential solutions:
  - warn the user before editing the local storage?
  - work with the [`storage`][storageEvent] event?
 
+[storageEvent]: https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event "storage event - MDN"
+
+-----
 
 ## Multiple lists
 
@@ -526,8 +535,3 @@ Think about how you might allow for multiple shopping lists to be stored and man
 What user interface changes would be required?
 
 Try refactoring the code to allow the user to create and manage multiple named lists.
-
-
-[String.prototype.split]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split "String.prototype.split - MDN"
-
-[storageEvent]: https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event "storage event - MDN"
