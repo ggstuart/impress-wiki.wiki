@@ -25,8 +25,8 @@ const url = `${root}/${params.get("file")}.md`;
 # Basic approach
 
 We convert a url into a list of markdown strings using `loadMultiple`.
-Each markdown string is appended into the impress presentation.
-Once complete, we dispatch a custom `MarkdownPrepared` event which triggers any post processing.
+Each string is appended to the impress presentation.
+Once complete, we dispatch a custom `MarkdownPrepared` event.
 
 ```JavaScript
 const slides = document.querySelector("#impress");
