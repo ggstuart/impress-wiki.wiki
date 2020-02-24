@@ -18,8 +18,9 @@ We will manage the content of an HTML [unordered list][ulElement] element using 
 ## 1.Build a list
 
 
-Start with a blank template and add a simple header and a single `<ul>` element.
-This list element will become our shopping list.
+Start with a blank template. Add a `<link>` to a stylesheet in the `<head>` and place a script just before the closing `</body>` tag.
+
+In the `<body>` element, add a simple `<header>` and a single `<ul>` element.
 
 ```html
 <header>
@@ -28,10 +29,12 @@ This list element will become our shopping list.
 <ul id="shopping"></ul>
 ```
 
+This list element will become our shopping list.
 Use an `<ol>` if you want numbering.
-Give the list the id `shopping` so we can select it by id.
+Add the attribute `id="shopping"` to the list so we can select it using [document.getElementById][getElementById].
 
-Add a link to a stylesheet and place a script just before the closing `</body>` tag.
+
+[getElementById] https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById "getElementById - MDN"
 
 -----
 
