@@ -261,7 +261,7 @@ We now have a very basic working list.
 
 -----
 
-# Review
+## Review
 
 
 Wrap the list and these new elements in a `main` element.
@@ -496,7 +496,7 @@ This keeps all our variables cleanly outside of the global scope.
 
 -----
 
-# Challenges
+## Challenges
 
 The shopping list app is now fairly functional. However, there are a few scenarios where it could be frustrating to work with and a few possible improvements.
 
