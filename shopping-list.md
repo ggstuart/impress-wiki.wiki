@@ -38,6 +38,7 @@ Add the attribute `id="shopping"` to the list so we can select it using [`docume
 
 -----
 
+## Template
 Your `index.html` should look something like this.
 
 ```html
@@ -307,6 +308,8 @@ We have created a new button for each element and appended it to the list item.
 When we add new items, they now also contain a button which we will use to delete the individual list item.
 
 -----
+
+## A closure
 
 We need the new button to delete the entire `li` element. For this we use a closure.
 We add an event listener to each button which removes the parent element from the list.
