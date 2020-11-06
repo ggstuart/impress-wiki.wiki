@@ -10,7 +10,7 @@ The labs are evolving documents so there may be slight differences between the v
 
 # Lab - 01
 
-A [basic introduction](https://raw.githubusercontent.com/wiki/ggstuart/impress-wiki/lab-01.md) to the tools and technologies.
+A [basic introduction](https://ggstuart.github.io/impress-wiki?file=lab-01) to the tools and technologies.
 
 -----
 
