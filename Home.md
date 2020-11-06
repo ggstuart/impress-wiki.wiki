@@ -1,9 +1,9 @@
-<h2>Labs available</h2>
-<nav>
-  <span>01: Introduction</span>
-  <span>02: Flexbox</span>
-  <span>03: Git</span>
-  <span>04: Responsive design</span>
-  <span>05: User input</span>
-  <a href="?file=shopping-list#/start">06: Local storage</a>
-</nav>
+# CTEC3905
+
+## Welcome to the CTECT3905 wiki
+
+These pages contain the primary course material for CTEC3905.
+
+ - [Lectures](lectures)
+
+ - [Lab sessions](labs)
