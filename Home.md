@@ -4,6 +4,6 @@
 
 These pages contain the primary course material for CTEC3905.
 
- - [Lectures](lectures)
+ - [Lectures](https://ggstuart.github.io/impress-wiki?file=lectures)
 
- - [Lab sessions](labs)
+ - [Lab sessions](https://ggstuart.github.io/impress-wiki?file=)
