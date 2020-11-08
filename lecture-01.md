@@ -68,8 +68,7 @@ No more than **4 separate pages** or **4 distinct screen sections** (for a Singl
 
 Most 3rd year students want to create something of use in a **future career**, others choose something that helps **develop a skill** or **interest**.
 
----
-
+-----
 ## **ASSIGNMENT** SUMMARY
 
 - **Weighting:** 100% of module mark
@@ -77,7 +76,7 @@ Most 3rd year students want to create something of use in a **future career**, o
 - **Feedback:** by 16:00 Friday 1 May 2020 (week 31)
 - **Submission:** two URLs to the Assessment submission link on Blackboard - *GIT repository URL* and *live GitHub pages URL*
 
----
+-----
 
 ## **ASSIGNMENT** MARKING
 
@@ -118,7 +117,7 @@ are **numbered**:
 **agile learning materials** mean there's a **lab and lecture plan**
 but some content **emerges as the module progresses**
 
----
+-----
 
 ## **BLACKBOARD** AREAS
 <!-- .slide: class="smalltext" -->
@@ -131,7 +130,7 @@ but some content **emerges as the module progresses**
 - **Learning Materials:** resources as required/requested
 - **Assessment:** assignment brief, marking scheme, hand-in
 
----
+-----
 
 ## **BLACKBOARD** LEARNING MATERIALS
 
@@ -155,7 +154,7 @@ The **Learning Materials** section contains:
 
 **DON’T** use other social online version control services (BitBucket, GitLab…) for this module
 
----
+-----
 
 ## GIT **MODULE PAGES**
 
@@ -187,7 +186,7 @@ your **web developer friends might say** (every year!):
 People will always ask "[should I learn X **OR** Y?](https://www.quora.com/Is-React-killing-Angular)" or [A **OR** B](https://www.quora.com/What-framework-is-faster-Angular-or-React/answer/Aymeric-Tibere?srid=2K0v)…
 and ignore the fact that [there's a **C**](https://www.quora.com/What-are-the-alternatives-to-AngularJS-2-0-ReactJS-or-PolymerJS/answer/Dave-Everitt) or [a **Z**](https://www.quora.com/Should-I-learn-React-or-AngularJS/answer/Dave-Everitt?srid=2K0v)!
 
----
+-----
 
 ## WHY THESE AREN'T COVERED
 <!-- .slide: class="smalltext" -->
@@ -213,7 +212,7 @@ The **official learning outcomes** are:
 3. Demonstrate critical understanding of **Information Architecture**, interface **design**, **usability** and **semantic markup**
 4. Use **GIT** and GitHub for **version control** and code storage
 
----
+-----
 
 ## LEARNING **EXTRAS**
 
@@ -239,7 +238,7 @@ The **official learning outcomes** are:
 [The birth of the web (CERN)](https://home.cern/topics/birth-web) (probably before you were born)  
 [A history of HTML](https://www.w3.org/People/Raggett/book4/ch02.html)—Dave Raggett 1998, co-editor HTML4 spec
 
----
+-----
 
 ## Mosaic (1993)
 <!-- .slide: class="crammed smalltext" -->
@@ -248,7 +247,7 @@ The first visual web browser
 
 ![The NCSA browser](history/NCSA-Mosaic.png)
 
----
+-----
 
 ## Mosaic (again)
 <!-- .slide: class="crammed smalltext" -->
@@ -257,7 +256,7 @@ The first visual web browser (on a Mac)
 
 ![The NCSA browser](history/NCSAMosaic1-Mac.png)
 
----
+-----
 
 # Latest version: **HTML5**
 
@@ -278,7 +277,7 @@ For a great infographic see
 **FRONT END: ‘client’**  
   (the subject of this module) typically a web browser—**receives content** from the server, **renders and displays** the pages you view, creates the **HTML DOM**, applies **CSS** styles and handles **JavaScript** interactions, including communication with online data.
 
----
+-----
 
 # HOW WEBSITES WORK: **2**
 <!-- .slide: class="crammed" -->
@@ -301,7 +300,7 @@ Then what actually **appears** in the browser:
 <body>
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **3**
 <!-- .slide: class="crammed" -->
@@ -322,7 +321,7 @@ Then what actually **appears** in the browser:
 </html>
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **4**
 <!-- .slide: class="crammed" -->
@@ -337,7 +336,7 @@ Visible content is between **matching pairs** of HTML tags:
 <footer>The box at the bottom</footer>
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **5**
 <!-- .slide: class="crammed" -->
@@ -355,7 +354,7 @@ The only other **'self-closing' tags** you might use are:
 <input> <!-- for forms -->
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **6**
 <!-- .slide: class="crammed" -->
@@ -375,7 +374,7 @@ It can also link to a **specific section on the same page**, identified by an HT
 </section>
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **7**
 <!-- .slide: class="crammed" -->
@@ -395,7 +394,7 @@ most HTML tags are **nested inside** other HTML tags:
 </main>
 ```
 
----
+-----
 
 # HOW WEBSITES WORK: **8**
 
