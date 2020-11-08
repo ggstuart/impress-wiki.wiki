@@ -5,7 +5,7 @@
 ## **Front-End Web Development**
 ### Lecture 01
 
-===
+-----
 
 # STAFF CONTACTS
 <!-- .slide: class="crammed smalltext" -->
@@ -26,7 +26,7 @@ General queries and admin issues:
 
 **Tutor contact outside classes is strictly by email** -->
 
----
+-----
 
 ## STAFF **KNOWLEDGE**
 
@@ -36,7 +36,7 @@ General queries and admin issues:
 - Front-end web development is **continuously evolving**
 - Tutors are also **always learning**
 
-===
+-----
 
 # **Dunning-Kruger** effect
 <!-- .slide: class="smalltext smallhead centered" -->
@@ -47,7 +47,7 @@ General queries and admin issues:
 
 [The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
 
-===
+-----
 
 # HTML, CSS, JAVASCRIPT
 <!-- .slide: class="smallimg centered" -->
@@ -58,7 +58,7 @@ General queries and admin issues:
 - **CSS** specifies _**Appearance**_
 - **JavaScript** handles _**Behaviour**_
 
-===
+-----
 
 # ASSIGNMENT
 
@@ -92,7 +92,7 @@ Most 3rd year students want to create something of use in a **future career**, o
 
 See the marking criteria under **Blackboard -> Assessment**
 
-===
+-----
 
 # ATTENDANCE
 
@@ -104,7 +104,7 @@ See the marking criteria under **Blackboard -> Assessment**
 
 Specific **learning outcomes** are given for some labs
 
-===
+-----
 
 # BLACKBOARD
 
@@ -144,7 +144,7 @@ The **Learning Materials** section contains:
 - recommended **books** and **articles**
 - other useful **front-end resources**
 
-===
+-----
 
 # GIT **AND GITHUB**
 
@@ -170,7 +170,7 @@ The **Learning Materials** section contains:
 - there's an unforeseen **browser issue**
 - lab exercise code needs **clarification**
 
-===
+-----
 
 # NOT COVERED
 <!-- .slide: class="smalltext" -->
@@ -201,7 +201,7 @@ and ignore the fact that [there's a **C**](https://www.quora.com/What-are-the-al
 - We don't teach Bootstrap/SASS/LESS/cssnext, etc. because  
 **CSS Grid Layout** with custom properties **is the framework**
 
-===
+-----
 
 # LEARNING **OUTCOMES**
 <!-- .slide: class="crammed" -->
@@ -223,7 +223,7 @@ The **official learning outcomes** are:
 - an ability to **critically evaluate** internet technologies and languages
 - pointers towards **what’s happening next** for web technologies
 
-===
+-----
 
 # A BRIEF **HTML HISTORY**
 <!-- .slide: class="crammed smalltext" -->
@@ -267,7 +267,7 @@ The first visual web browser (on a Mac)
 For a great infographic see
 [The History of HTML5, Matt Silverman, 2012](http://mashable.com/2012/07/17/history-html5/)
 
-===
+-----
 
 # HOW WEBSITES WORK: **1**
 <!-- .slide: class="crammed" -->
@@ -412,7 +412,7 @@ You can add **HTML comments** in your code:
 
 Text between `<!--` and `-->` won't show on screen.
 
-===
+-----
 
 # SUMMARY:
 
@@ -422,13 +422,13 @@ Text between `<!--` and `-->` won't show on screen.
 - **indent your code** as you go, with *2 spaces*
 - **JavaScript** is for *programming* interaction or data
 
-===
+-----
 
 # AN ANSWER TO:
 
 **"[I want to be a Web Developer but I know nothing…](https://www.quora.com/I-want-to-be-a-web-developer-but-I-know-absolutely-nothing-about-it-What-should-I-learn-and-how-and-where-can-I-learn-it/answer/Dave-Everitt?srid=2K0v\)"**
 
-===
+-----
 
 <!-- .slide: class="crammed smalltext" -->
 
@@ -440,12 +440,12 @@ Text between `<!--` and `-->` won't show on screen.
 
 [What is front-end development?](https://www.theguardian.com/help/insideguardian/2009/sep/28/blogpost) —Ivan Codesido, The Guardian Online, 29sep2009 (yes, it’s still relevant or it wouldn’t be here)
 
-===
+-----
 
 <!-- .slide: class="centered" -->
 ![Guardian source code job offer](general/guardian-source-code-recruitment.png)
 
-===
+-----
 
 # ONLINE RESOURCES
 
@@ -455,14 +455,14 @@ Text between `<!--` and `-->` won't show on screen.
 - [Learn CSS](https://www.codecademy.com/learn/learn-css)
 - [Learn how to build websites](https://www.codecademy.com/learn/paths/learn-how-to-build-websites)
 - [Introduction to JavaScript](https://www.codecademy.com/learn/introduction-to-javascript)
-===
+-----
 
 See the [2018 Module Options presentation](https://ctec3905.github.io/module-options-2018/#/)
 
 **IMPORTANT:**  
 although this is still good for an overview, there have been some changes since then
 
-===
+-----
 
 # END
 
