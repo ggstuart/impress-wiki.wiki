@@ -2,6 +2,7 @@
 
 ![HTML logo](images/HTML5_Badge.svg =250x250)
 ![CSS logo](images/CSS3_Badge.svg =250x250)
+![JavaScript logo](images/JS_Badge.svg =250x250)
 
 ## **Front-End Web Development**
 ### Lecture 01
