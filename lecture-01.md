@@ -1,7 +1,7 @@
 # CTEC3905
-<!-- .slide: class="centered" -->
 
-![HTML, CSS, JavaScript logos](images/HTML5_Badge.svg =250x250 "HTML, CSS, JavaScript logos")
+![HTML logo](images/HTML5_Badge.svg =250x250)
+![CSS logo](images/CSS3_Badge.svg =250x250)
 
 ## **Front-End Web Development**
 ### Lecture 01
