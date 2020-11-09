@@ -1,7 +1,7 @@
 # CTEC3905
 <!-- .slide: class="centered" -->
 
-![HTML, CSS, JavaScript logos](html-css-js-500.png)<!-- .element: class="imgBackground" -->
+![HTML, CSS, JavaScript logos](https://www.w3.org/html/logo/downloads/HTML5_Badge.svg)<!-- .element: class="imgBackground" -->
 ## **Front-End Web Development**
 ### Lecture 01
 
