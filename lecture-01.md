@@ -14,17 +14,18 @@
 
 ## STAFF CONTACTS
 
-### Module leader: **Graeme Stuart**
+### Module leader:
 
-gstuart@dmu.ac.uk
+Primary contact point
+
+**Graeme Stuart**: gstuart@dmu.ac.uk
 
 <hr>
 
-**Tutors**
+### Tutors
 
-- Labs: **Graeme Stuart**: gstuart@dmu.ac.uk
-
-**Tutor contact outside classes is strictly by email**
+- **Salimah Mohamed**: salimah.mohamed@dmu.ac.uk
+- **Tarjana Yagnik**: tarjana.yagnik@dmu.ac.uk
 
 -----
 
