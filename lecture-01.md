@@ -1,6 +1,6 @@
 # CTEC3905
 
-| ![HTML logo](images/HTML5_Badge.svg =25%) | ![CSS logo](images/CSS3_Badge.svg =25%) | ![JavaScript logo](images/JS_Badge.svg =25%) |
+| ![HTML logo](images/HTML5_Badge.svg) | ![CSS logo](images/CSS3_Badge.svg) | ![JavaScript logo](images/JS_Badge.svg) |
 |:--:|:--:|:--:|
 | *HTML5* | *CSS3* | *JavaScript* |
 
