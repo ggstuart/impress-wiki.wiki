@@ -23,10 +23,12 @@
 ---
 
 | | |
-|:--:|:--:|
+|:--:|:--|
 | ![HTML logo](images/html5_badge.svg) | **HTML** defines _**Content**_ |
 | ![CSS logo](images/css3_badge.svg) | **CSS** specifies _**Appearance**_ |
 | ![JavaScript logo](images/javascript_badge.svg) | **JavaScript** handles _**Behaviour**_ |
+
+The three key technologies we will learn.
 
 -----
 ## STAFF CONTACTS
@@ -34,6 +36,8 @@
 - **Graeme Stuart**: gstuart@dmu.ac.uk
 - **Salimah Mohamed**: salimah.mohamed@dmu.ac.uk
 - **Tarjana Yagnik**: tarjana.yagnik@dmu.ac.uk
+
+### Experience
 
 - Years of professional and academic **experience**
 - We don't know **everything**
@@ -52,7 +56,7 @@ No more than **4 separate pages** or **4 distinct screen sections** (for a Singl
 Most 3rd year students want to create something of use in a **future career**, others choose something that helps **develop a skill** or **interest**.
 
 -----
-## **ASSIGNMENT** SUMMARY
+## ASSIGNMENT SUMMARY
 
 - **Weighting:** 100% of module mark
 - **Deadline:** 16:00 Friday 3 April 2020 (week 27)
