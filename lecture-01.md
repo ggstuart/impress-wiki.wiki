@@ -12,24 +12,19 @@
 
 -----
 
-# STAFF CONTACTS
-<!-- .slide: class="crammed smalltext" -->
+## STAFF CONTACTS
 
-**Module leader:**
+### Module leader: **Graeme Stuart**
 
-General queries and admin issues:
-
-**Graeme Stuart**: gstuart@dmu.ac.uk
+gstuart@dmu.ac.uk
 
 <hr>
 
-<!-- **Tutors**
+**Tutors**
 
 - Labs: **Graeme Stuart**: gstuart@dmu.ac.uk
-- Labs: **Fania Raczinski**: fania.raczinski@dmu.ac.uk
-- Lectures: **Dave Everitt**: deveritt@dmu.ac.uk
 
-**Tutor contact outside classes is strictly by email** -->
+**Tutor contact outside classes is strictly by email**
 
 -----
 
@@ -41,16 +36,17 @@ General queries and admin issues:
 - Front-end web development is **continuously evolving**
 - Tutors are also **always learning**
 
------
+---
 
 # **Dunning-Kruger** effect
-<!-- .slide: class="smalltext smallhead centered" -->
 
 **BEWARE:** you're probably **better** or **worse** than you think you are:
 
 ![](general/dunning-kruger-effect.jpg)
 
 [The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
+
+> Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. https://doi.org/10.1037/0022-3514.77.6.1121
 
 -----
 
