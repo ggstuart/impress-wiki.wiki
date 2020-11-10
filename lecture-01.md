@@ -12,29 +12,21 @@
 
 -----
 
-## STAFF CONTACTS
-
-### Module leader
-
-**Graeme Stuart**: gstuart@dmu.ac.uk
-
-Primary contact point
-
-<hr>
-
-### Tutors
-
-- **Salimah Mohamed**: salimah.mohamed@dmu.ac.uk
-- **Tarjana Yagnik**: tarjana.yagnik@dmu.ac.uk
-
-By agreement
-
------
 ![The Dunning-Kruger effect](images/dunning-kruger.png)
 
 <small>
   Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 </small>
+-----
+
+## STAFF CONTACTS
+
+| Name | email | |
+|:--|:--:|:--:|
+| **Graeme Stuart** | gstuart@dmu.ac.uk | module leader |
+| **Salimah Mohamed** | salimah.mohamed@dmu.ac.uk | |
+| **Tarjana Yagnik** | tarjana.yagnik@dmu.ac.uk | |
+
 -----
 
 ## STAFF **KNOWLEDGE**
