@@ -56,13 +56,13 @@ By agreement
 # HTML, CSS, JAVASCRIPT
 <!-- .slide: class="smallimg centered" -->
 
-![HTML logo](images/html5_badge.svg)
-![CSS logo](images/css3_badge.svg)
-![JavaScript logo](images/javascript_badge.svg)
+| | |
+|:--:|:--:|
+| ![HTML logo](images/html5_badge.svg) | **HTML** defines _**Content**_ |
+| ![CSS logo](images/css3_badge.svg) | **CSS** specifies _**Appearance**_ |
+| ![JavaScript logo](images/javascript_badge.svg) | **JavaScript** handles _**Behaviour**_ |
 
-- **HTML** defines _**Content**_
-- **CSS** specifies _**Appearance**_
-- **JavaScript** handles _**Behaviour**_
+
 
 -----
 
