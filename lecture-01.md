@@ -1,11 +1,13 @@
 # CTEC3905
+## Front-End Web Development
+
+---
 
 | ![HTML logo](images/HTML5_Badge.svg) | ![CSS logo](images/CSS3_Badge.svg) | ![JavaScript logo](images/JS_Badge.svg) |
 |:--:|:--:|:--:|
 | *HTML5* | *CSS3* | *JavaScript* |
 
 
-## Front-End Web Development
 ### Lecture 01: Introduction
 
 -----
