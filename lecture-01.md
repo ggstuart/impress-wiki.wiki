@@ -59,15 +59,20 @@ Most 3rd year students want to create something of use in a **future career**, o
 ## ASSIGNMENT SUMMARY
 
 - **Weighting:** 100% of module mark
+
 - **Deadline:** 16:00 Friday 3 April 2020 (week 27)
+
 - **Feedback:** by 16:00 Friday 1 May 2020 (week 31)
+
 - **Submission:** two URLs to the Assessment submission link on Blackboard - *GIT repository URL* and *live GitHub pages URL*
 
 -----
 
-## **ASSIGNMENT** MARKING
+## ASSIGNMENT MARKING
 
-**4 main sections**, each with **5 detailed criteria**
+### four main sections
+
+Each section includes **5 detailed criteria**, giving a total of 20 criteria.
 
 | | |
 |---|---|
@@ -76,7 +81,7 @@ Most 3rd year students want to create something of use in a **future career**, o
 | **3** | Responsiveness, Accessibility and Interaction |
 | **4** | GIT Version Control |
 
-See the marking criteria under **Blackboard -> Assessment**
+<small>See the marking criteria under **Blackboard -> Assessment**</small>
 
 -----
 
