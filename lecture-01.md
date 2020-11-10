@@ -1,10 +1,9 @@
 # CTEC3905
 
-<figure>
-![HTML logo](images/HTML5_Badge.svg =25%)
-![CSS logo](images/CSS3_Badge.svg =25%)
-![JavaScript logo](images/JS_Badge.svg =25%)
-</figure>
+| ![HTML logo](images/HTML5_Badge.svg =25%) | ![CSS logo](images/CSS3_Badge.svg =25%) | ![JavaScript logo](images/JS_Badge.svg =25%) |
+|:--:|:--:|:--:|
+| *HTML5* | *CSS3* | *JavaScript* |
+
 
 ## Front-End Web Development
 ### Lecture 01: Introduction
