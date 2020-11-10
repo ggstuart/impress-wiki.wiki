@@ -33,7 +33,8 @@
 -----
 
 ## HTML, CSS, JAVASCRIPT
-<!-- .slide: class="smallimg centered" -->
+
+---
 
 | | |
 |:--:|:--:|
@@ -44,12 +45,11 @@
 
 
 -----
-
 ## ASSIGNMENT
 
 ### A website on a topic of your own choice
 
-No more than **4 separate pages** or **4 distinct screen sections** (for a Single-Page App) that demonstrates your knowledge of **all three front-end languages**.
+No more than **4 separate pages** or **4 distinct screen sections** (for a Single-Page App) that demonstrate your knowledge of **all three front-end languages**.
 
 Most 3rd year students want to create something of use in a **future career**, others choose something that helps **develop a skill** or **interest**.
 
