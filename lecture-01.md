@@ -18,6 +18,17 @@
 </small>
 -----
 
+## HTML, CSS, JAVASCRIPT
+
+---
+
+| | |
+|:--:|:--:|
+| ![HTML logo](images/html5_badge.svg) | **HTML** defines _**Content**_ |
+| ![CSS logo](images/css3_badge.svg) | **CSS** specifies _**Appearance**_ |
+| ![JavaScript logo](images/javascript_badge.svg) | **JavaScript** handles _**Behaviour**_ |
+
+-----
 ## STAFF CONTACTS
 
 - **Graeme Stuart**: gstuart@dmu.ac.uk
@@ -32,19 +43,6 @@
 
 -----
 
-## HTML, CSS, JAVASCRIPT
-
----
-
-| | |
-|:--:|:--:|
-| ![HTML logo](images/html5_badge.svg) | **HTML** defines _**Content**_ |
-| ![CSS logo](images/css3_badge.svg) | **CSS** specifies _**Appearance**_ |
-| ![JavaScript logo](images/javascript_badge.svg) | **JavaScript** handles _**Behaviour**_ |
-
-
-
------
 ## ASSIGNMENT
 
 ### A website on a topic of your own choice
