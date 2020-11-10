@@ -54,7 +54,9 @@ General queries and admin issues:
 # HTML, CSS, JAVASCRIPT
 <!-- .slide: class="smallimg centered" -->
 
-![HTML, CSS, JavaScript logos](html-css-js-500.png)
+![HTML logo](images/HTML5_Badge.svg =250x250)
+![CSS logo](images/CSS3_Badge.svg =250x250)
+![JavaScript logo](images/JS_Badge.svg =250x250)
 
 - **HTML** defines _**Content**_
 - **CSS** specifies _**Appearance**_
