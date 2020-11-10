@@ -20,11 +20,9 @@
 
 ## STAFF CONTACTS
 
-| Name | email |
-|:--|:--:|
-| **Graeme Stuart** | gstuart@dmu.ac.uk |
-| **Salimah Mohamed** | salimah.mohamed@dmu.ac.uk |
-| **Tarjana Yagnik** | tarjana.yagnik@dmu.ac.uk |
+ - **Graeme Stuart**: gstuart@dmu.ac.uk
+ - **Salimah Mohamed**: salimah.mohamed@dmu.ac.uk
+ - **Tarjana Yagnik**: tarjana.yagnik@dmu.ac.uk
 
 -----
 
