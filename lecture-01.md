@@ -32,7 +32,6 @@ By agreement
 -----
 
 ## The Dunning-Kruger effect
-
 ![The Dunning-Kruger effect](images/dunning-kruger.png)
 
 [The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
