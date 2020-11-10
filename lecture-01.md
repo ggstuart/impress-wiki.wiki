@@ -11,7 +11,6 @@
 ### Lecture 01: Introduction
 
 -----
-
 ![The Dunning-Kruger effect](images/dunning-kruger.png)
 
 <small>
