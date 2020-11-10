@@ -75,7 +75,7 @@ Most 3rd year students want to create something of use in a **future career**, o
 Each section includes **5 detailed criteria**, giving a total of 20 criteria.
 
 | | |
-|---|---|
+|:---:|:---|
 | **1** | HTML and CSS Code Quality |
 | **2** | JavaScript, APIs & JSON |
 | **3** | Responsiveness, Accessibility and Interaction |
