@@ -1,4 +1,4 @@
-# CTEC3905
+## CTEC3905
 ## Front-End Web Development
 
 ---
@@ -47,7 +47,7 @@ By agreement
 
 -----
 
-# HTML, CSS, JAVASCRIPT
+## HTML, CSS, JAVASCRIPT
 <!-- .slide: class="smallimg centered" -->
 
 | | |
@@ -60,7 +60,7 @@ By agreement
 
 -----
 
-# ASSIGNMENT
+## ASSIGNMENT
 
 **A website on a topic of your own choice**
 
@@ -93,7 +93,7 @@ See the marking criteria under **Blackboard -> Assessment**
 
 -----
 
-# ATTENDANCE
+## ATTENDANCE
 
 `let regularAttendance = "better grade";`
 
@@ -105,9 +105,9 @@ Specific **learning outcomes** are given for some labs
 
 -----
 
-# BLACKBOARD
+## BLACKBOARD
 
-## ALL **LECTURES** and  **LABS**…
+### ALL **LECTURES** and  **LABS**…
 
 are **numbered**:
 
@@ -145,7 +145,7 @@ The **Learning Materials** section contains:
 
 -----
 
-# GIT **AND GITHUB**
+## GIT **AND GITHUB**
 
 - open a [free GitHub 3 year Education Account](https://education.github.com/)
 - the module assignment requires **regular GIT commits**
@@ -171,7 +171,7 @@ The **Learning Materials** section contains:
 
 -----
 
-# NOT COVERED
+## NOT COVERED
 <!-- .slide: class="smalltext" -->
 
 your **web developer friends might say** (every year!):
@@ -202,7 +202,7 @@ and ignore the fact that [there's a **C**](https://www.quora.com/What-are-the-al
 
 -----
 
-# LEARNING **OUTCOMES**
+## LEARNING **OUTCOMES**
 <!-- .slide: class="crammed" -->
 
 The **official learning outcomes** are:
@@ -224,7 +224,7 @@ The **official learning outcomes** are:
 
 -----
 
-# A BRIEF **HTML HISTORY**
+## A BRIEF **HTML HISTORY**
 <!-- .slide: class="crammed smalltext" -->
 
 - **SGML** is the basis (`title`, `h1-6`, `p`, `ol`, `ul`...)
@@ -258,7 +258,7 @@ The first visual web browser (on a Mac)
 
 -----
 
-# Latest version: **HTML5**
+## Latest version: **HTML5**
 
 *Semantic* tags (they **do** what they **say**) e.g.
 `header`, `figure`+`figcaption`, `nav`, `main`, `section`, `footer`…
@@ -268,7 +268,7 @@ For a great infographic see
 
 -----
 
-# HOW WEBSITES WORK: **1**
+## HOW WEBSITES WORK: **1**
 <!-- .slide: class="crammed" -->
 
 **BACK END: ‘server’**  
@@ -279,7 +279,7 @@ For a great infographic see
 
 -----
 
-# HOW WEBSITES WORK: **2**
+## HOW WEBSITES WORK: **2**
 <!-- .slide: class="crammed" -->
 
 HTML5 documents begins with this **document type**:
@@ -302,7 +302,7 @@ Then what actually **appears** in the browser:
 
 -----
 
-# HOW WEBSITES WORK: **3**
+## HOW WEBSITES WORK: **3**
 <!-- .slide: class="crammed" -->
 
 **All websites** have the following **fundamental HTML tags**
@@ -323,7 +323,7 @@ Then what actually **appears** in the browser:
 
 -----
 
-# HOW WEBSITES WORK: **4**
+## HOW WEBSITES WORK: **4**
 <!-- .slide: class="crammed" -->
 
 Visible content is between **matching pairs** of HTML tags:
@@ -338,7 +338,7 @@ Visible content is between **matching pairs** of HTML tags:
 
 -----
 
-# HOW WEBSITES WORK: **5**
+## HOW WEBSITES WORK: **5**
 <!-- .slide: class="crammed" -->
 
 Some tags **don't need 'closing'** e.g. the `img` tag:
@@ -356,7 +356,7 @@ The only other **'self-closing' tags** you might use are:
 
 -----
 
-# HOW WEBSITES WORK: **6**
+## HOW WEBSITES WORK: **6**
 <!-- .slide: class="crammed" -->
 
 A **hyperlink** goes to **another page**, **website**.  
@@ -376,7 +376,7 @@ It can also link to a **specific section on the same page**, identified by an HT
 
 -----
 
-# HOW WEBSITES WORK: **7**
+## HOW WEBSITES WORK: **7**
 <!-- .slide: class="crammed" -->
 
 most HTML tags are **nested inside** other HTML tags:
@@ -396,7 +396,7 @@ most HTML tags are **nested inside** other HTML tags:
 
 -----
 
-# HOW WEBSITES WORK: **8**
+## HOW WEBSITES WORK: **8**
 
 You can add **HTML comments** in your code:
 
@@ -413,7 +413,7 @@ Text between `<!--` and `-->` won't show on screen.
 
 -----
 
-# SUMMARY:
+## SUMMARY:
 
 - **HTML** you only need some tags, *don't* learn them all!
 - **HTML** tags are *nested* inside other HTML tags
@@ -423,7 +423,7 @@ Text between `<!--` and `-->` won't show on screen.
 
 -----
 
-# AN ANSWER TO:
+## AN ANSWER TO:
 
 **"[I want to be a Web Developer but I know nothing…](https://www.quora.com/I-want-to-be-a-web-developer-but-I-know-absolutely-nothing-about-it-What-should-I-learn-and-how-and-where-can-I-learn-it/answer/Dave-Everitt?srid=2K0v\)"**
 
@@ -446,7 +446,7 @@ Text between `<!--` and `-->` won't show on screen.
 
 -----
 
-# ONLINE RESOURCES
+## ONLINE RESOURCES
 
 **Codecademy** has the following free courses:
 
@@ -463,6 +463,6 @@ although this is still good for an overview, there have been some changes since 
 
 -----
 
-# END
+## END
 
 Please discuss module-related issues and questions with your **module tutor** or **module leader**
