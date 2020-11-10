@@ -1,4 +1,4 @@
-## CTEC3905
+# CTEC3905
 ## Front-End Web Development
 
 ---
@@ -62,7 +62,7 @@ By agreement
 
 ## ASSIGNMENT
 
-**A website on a topic of your own choice**
+### A website on a topic of your own choice
 
 No more than **4 separate pages** or **4 distinct screen sections** (for a Single-Page App) that demonstrates your knowledge of **all three front-end languages**.
 
