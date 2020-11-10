@@ -42,7 +42,7 @@ gstuart@dmu.ac.uk
 
 **BEWARE:** you're probably **better** or **worse** than you think you are:
 
-![](images/dunning-kruger-effect.jpg)
+![](images/dunning-kruger.png)
 
 [The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
 
