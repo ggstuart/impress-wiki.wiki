@@ -32,14 +32,9 @@ By agreement
 -----
 ![The Dunning-Kruger effect](images/dunning-kruger.png)
 
-[The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
-
-**BEWARE:** you're probably **better** or **worse** than you think you are:
-
 <small>
   Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 </small>
-
 -----
 
 ## STAFF **KNOWLEDGE**
