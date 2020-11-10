@@ -1,11 +1,13 @@
 # CTEC3905
 
-![HTML logo](images/HTML5_Badge.svg =250x250)
-![CSS logo](images/CSS3_Badge.svg =250x250)
-![JavaScript logo](images/JS_Badge.svg =250x250)
+<figure>
+![HTML logo](images/HTML5_Badge.svg =25%)
+![CSS logo](images/CSS3_Badge.svg =25%)
+![JavaScript logo](images/JS_Badge.svg =25%)
+</figure>
 
-## **Front-End Web Development**
-### Lecture 01
+## Front-End Web Development
+### Lecture 01: Introduction
 
 -----
 
