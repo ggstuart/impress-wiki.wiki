@@ -14,11 +14,11 @@
 
 ## STAFF CONTACTS
 
-### Module leader:
-
-Primary contact point
+### Module leader
 
 **Graeme Stuart**: gstuart@dmu.ac.uk
+
+Primary contact point
 
 <hr>
 
@@ -26,6 +26,8 @@ Primary contact point
 
 - **Salimah Mohamed**: salimah.mohamed@dmu.ac.uk
 - **Tarjana Yagnik**: tarjana.yagnik@dmu.ac.uk
+
+By agreement
 
 -----
 
@@ -37,17 +39,17 @@ Primary contact point
 - Front-end web development is **continuously evolving**
 - Tutors are also **always learning**
 
----
+-----
 
 ## Dunning-Kruger effect
 
 **BEWARE:** you're probably **better** or **worse** than you think you are:
 
-![](images/dunning-kruger.png)
+![The Dunning-Kruger effect](images/dunning-kruger.png)
 
 [The Dunning-Kruger effect on RationalWiki](http://rationalwiki.org/wiki/Dunning-Kruger_effect)
 
-> Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. https://doi.org/10.1037/0022-3514.77.6.1121
+> Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 
 -----
 
