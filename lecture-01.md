@@ -3,7 +3,7 @@
 
 ---
 
-| ![HTML logo](images/HTML5_Badge.svg) | ![CSS logo](images/CSS3_Badge.svg) | ![JavaScript logo](images/JS_Badge.svg) |
+| ![HTML logo](images/html5_badge.svg) | ![CSS logo](images/css3_badge.svg) | ![JavaScript logo](images/javascript_badge.svg) |
 |:--:|:--:|:--:|
 | *HTML5* | *CSS3* | *JavaScript* |
 
@@ -53,9 +53,9 @@ gstuart@dmu.ac.uk
 # HTML, CSS, JAVASCRIPT
 <!-- .slide: class="smallimg centered" -->
 
-![HTML logo](images/HTML5_Badge.svg =250x250)
-![CSS logo](images/CSS3_Badge.svg =250x250)
-![JavaScript logo](images/JS_Badge.svg =250x250)
+![HTML logo](images/html5_badge.svg)
+![CSS logo](images/css3_badge.svg)
+![JavaScript logo](images/javascript_badge.svg)
 
 - **HTML** defines _**Content**_
 - **CSS** specifies _**Appearance**_
