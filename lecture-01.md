@@ -1,6 +1,8 @@
 # CTEC3905
 ## Front-End Web Development
 
+Module leader: **Graeme Stuart** - gstuart@dmu.ac.uk
+
 ---
 
 | ![HTML logo](images/html5_badge.svg) | ![CSS logo](images/css3_badge.svg) | ![JavaScript logo](images/javascript_badge.svg) |
@@ -10,12 +12,7 @@
 
 ### Lecture 01: Introduction
 
------
-![The Dunning-Kruger effect](images/dunning-kruger.png)
 
-<small>
-  Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
-</small>
 -----
 
 ## HTML, CSS, JAVASCRIPT
@@ -29,6 +26,14 @@
 | ![JavaScript logo](images/javascript_badge.svg) | **JavaScript** handles _**Behaviour**_ |
 
 The three key technologies we will learn.
+
+-----
+
+![The Dunning-Kruger effect](images/dunning-kruger.png)
+
+<small>
+  Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
+</small>
 
 -----
 ## STAFF CONTACTS
